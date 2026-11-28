@@ -168,42 +168,108 @@ architecture structureTopLevel of RISCV_Processor is
     );
   end component;
 
-  -- Control signals
-  signal ALUSrc, ALUControl, s_memHalfSelect : std_logic;
+  signal ALUSrc, ALUControl : std_logic;
   signal ImmType, s_selectAluOut : std_logic_vector(2 downto 0);
   signal s_rs1, s_rs2 : std_logic_vector(4 downto 0);
-
-  -- Tariq: ResultSrc is now 3 bits to support five writeback sources.
   signal ResultSrc : std_logic_vector(2 downto 0);
 
-  signal s_selectByte, s_selectDataSize,
-         s_selectByteToStore : std_logic_vector(1 downto 0);
-
-  signal s_sign, s_dir, s_arith,
-         s_storeHalfWordSelect, s_unsigned : std_logic;
-
-  signal s_selectedByte : std_logic_vector(7 downto 0);
-  signal s_selectedHalf : std_logic_vector(15 downto 0);
-
-  signal s_memTopHalf, s_memBottomHalf :
-         std_logic_vector(15 downto 0);
-
-  signal s_firstByte, s_secondByte,
-         s_thirdByte, s_fourthByte :
-         std_logic_vector(7 downto 0);
-
-  signal s_halfBE, s_byteBE : std_logic_vector(3 downto 0);
+  signal s_selectDataSize : std_logic_vector(1 downto 0);
+  signal s_sign, s_dir, s_arith, s_unsigned : std_logic;
 
   signal pc_addr_imm, PCPlusFour,
          writeData, readData1, readData2,
-         aluResult, s_dataFromMemory,
-         s_extendedHalf, s_extendedByte,
-         s_PCPlusImm, s_storeByte0,
-         s_storeByte1, s_storeByte2,
-         s_storeByte3, s_storeHalfWord0,
-         s_storeHalfWord1, s_selectedByteToStore,
-         s_selectedHalfToStore
-         : std_logic_vector(31 downto 0);
+         aluResult, s_dataFromMemory : std_logic_vector(31 downto 0);
+
+
+ component IF_ID is
+  port (
+    i_clk         : in  std_logic;
+    i_rst         : in  std_logic;
+    i_stall       : in  std_logic;
+    i_flush       : in  std_logic;
+    i_instruction : in  std_logic_vector(31 downto 0);
+    i_pc          : in  std_logic_vector(31 downto 0);
+    i_pc_plus4    : in  std_logic_vector(31 downto 0);
+
+    o_instruction : out std_logic_vector(31 downto 0);
+    o_pc          : out std_logic_vector(31 downto 0);
+    o_pc_plus4    : out std_logic_vector(31 downto 0)
+  );
+end component IF_ID;
+
+component ID_EX is
+  port (
+    i_clk, i_rst, i_stall, i_flush          : in std_logic;
+
+    i_read_data1, i_read_data2, i_immediate : in std_logic_vector(31 downto 0);
+    i_pc_plus4, i_pc_plus_imm               : in std_logic_vector(31 downto 0);
+    i_rd                                  : in std_logic_vector(4 downto 0);
+    i_alu_src, i_alu_control               : in std_logic;
+    i_select_alu_out                      : in std_logic_vector(2 downto 0);
+    i_sign, i_dir, i_arith                 : in std_logic;
+    i_mem_write                           : in std_logic;
+    i_select_data_size                    : in std_logic_vector(1 downto 0);
+    i_reg_write                           : in std_logic;
+    i_result_src                          : in std_logic_vector(2 downto 0);
+    i_halt                                : in std_logic;
+
+    o_read_data1, o_read_data2, o_immediate : out std_logic_vector(31 downto 0);
+    o_pc_plus4, o_pc_plus_imm               : out std_logic_vector(31 downto 0);
+    o_rd                                  : out std_logic_vector(4 downto 0);
+    o_alu_src, o_alu_control               : out std_logic;
+    o_select_alu_out                      : out std_logic_vector(2 downto 0);
+    o_sign, o_dir, o_arith                 : out std_logic;
+    o_mem_write                           : out std_logic;
+    o_select_data_size                    : out std_logic_vector(1 downto 0);
+    o_reg_write                           : out std_logic;
+    o_result_src                          : out std_logic_vector(2 downto 0);
+    o_halt                                : out std_logic
+  );
+end component ID_EX;
+
+component EX_MEM is
+  port (
+    i_clk, i_rst, i_stall, i_flush          : in std_logic;
+
+    i_alu_result, i_store_data, i_immediate : in std_logic_vector(31 downto 0);
+    i_pc_plus4, i_pc_plus_imm               : in std_logic_vector(31 downto 0);
+    i_rd                                   : in std_logic_vector(4 downto 0);
+    i_mem_write                            : in std_logic;
+    i_select_data_size                     : in std_logic_vector(1 downto 0);
+    i_sign, i_reg_write                     : in std_logic;
+    i_result_src                           : in std_logic_vector(2 downto 0);
+    i_halt                                 : in std_logic;
+
+    o_alu_result, o_store_data, o_immediate : out std_logic_vector(31 downto 0);
+    o_pc_plus4, o_pc_plus_imm               : out std_logic_vector(31 downto 0);
+    o_rd                                   : out std_logic_vector(4 downto 0);
+    o_mem_write                            : out std_logic;
+    o_select_data_size                     : out std_logic_vector(1 downto 0);
+    o_sign, o_reg_write                     : out std_logic;
+    o_result_src                           : out std_logic_vector(2 downto 0);
+    o_halt                                 : out std_logic
+  );
+end component EX_MEM;
+
+component MEM_WB is
+  port (
+    i_clk, i_rst, i_stall, i_flush         : in std_logic;
+
+    i_alu_result, i_load_data, i_immediate : in std_logic_vector(31 downto 0);
+    i_pc_plus4, i_pc_plus_imm              : in std_logic_vector(31 downto 0);
+    i_rd                                  : in std_logic_vector(4 downto 0);
+    i_reg_write                           : in std_logic;
+    i_result_src                          : in std_logic_vector(2 downto 0);
+    i_halt                                : in std_logic;
+
+    o_alu_result, o_load_data, o_immediate : out std_logic_vector(31 downto 0);
+    o_pc_plus4, o_pc_plus_imm              : out std_logic_vector(31 downto 0);
+    o_rd                                  : out std_logic_vector(4 downto 0);
+    o_reg_write                           : out std_logic;
+    o_result_src                          : out std_logic_vector(2 downto 0);
+    o_halt                                : out std_logic
+  );
+end component MEM_WB;
 
   -- =============================================================
   -- PART 2: Software-scheduled pipeline CONTROL declarations
@@ -291,6 +357,9 @@ architecture structureTopLevel of RISCV_Processor is
   signal MEM_WB_PCPlus4    : std_logic_vector(31 downto 0);
   signal MEM_WB_PCPlusImm  : std_logic_vector(31 downto 0);
 
+  signal s_IF_ID_Flush : std_logic;
+  signal s_ID_PCPlusImm : std_logic_vector(31 downto 0);
+
 begin
 
   -- ============================================================
@@ -302,138 +371,124 @@ begin
 
   MEM_MemWriteEnable <= EX_MEM_MemWrite and not iInstLd;
 
-  process(iCLK, iRST)
-  begin
-    if iRST = '1' then
+    s_IF_ID_Flush <= '0' when iInstLd = '0' and s_PC_Redirect = '0'
+                   else '1';
 
-      -- IF/ID datapath reset
-      IF_ID_Instruction <= x"00000013";
-      IF_ID_PC          <= (others => '0');
-      IF_ID_PCPlus4     <= (others => '0');
+  s_ID_PCPlusImm <= std_logic_vector(unsigned(IF_ID_PC) + unsigned(pc_addr_imm));
 
-      -- PC-related pipeline register reset
-      ID_EX_PCPlus4    <= (others => '0');
-      ID_EX_PCPlusImm  <= (others => '0');
-      EX_MEM_PCPlus4   <= (others => '0');
-      EX_MEM_PCPlusImm <= (others => '0');
-      MEM_WB_PCPlus4   <= (others => '0');
-      MEM_WB_PCPlusImm <= (others => '0');
+  IF_ID_reg : IF_ID
+    port map (
+      i_clk         => iCLK,
+      i_rst         => iRST,
+      i_stall       => '0',
+      i_flush       => s_IF_ID_Flush,
+      i_instruction => s_Inst,
+      i_pc          => s_PC,
+      i_pc_plus4    => PCPlusFour,
+      o_instruction => IF_ID_Instruction,
+      o_pc          => IF_ID_PC,
+      o_pc_plus4    => IF_ID_PCPlus4
+    );
 
-      -- ID/EX datapath reset
-      ID_EX_readData1 <= (others => '0');
-      ID_EX_readData2 <= (others => '0');
-      ID_EX_Immediate <= (others => '0');
-      ID_EX_rd        <= (others => '0');
+  ID_EX_reg : ID_EX
+    port map (
+      i_clk              => iCLK,
+      i_rst              => iRST,
+      i_stall            => '0',
+      i_flush            => '0',
+      i_read_data1       => readData1,
+      i_read_data2       => readData2,
+      i_immediate        => pc_addr_imm,
+      i_pc_plus4         => IF_ID_PCPlus4,
+      i_pc_plus_imm      => s_ID_PCPlusImm,
+      i_rd               => IF_ID_Instruction(11 downto 7),
+      i_alu_src          => ALUSrc,
+      i_alu_control      => ALUControl,
+      i_select_alu_out   => s_selectAluOut,
+      i_sign             => s_sign,
+      i_dir              => s_dir,
+      i_arith            => s_arith,
+      i_mem_write        => ID_MemWrite,
+      i_select_data_size => s_selectDataSize,
+      i_reg_write        => ID_RegWrite,
+      i_result_src       => ResultSrc,
+      i_halt             => ID_Halt,
+      o_read_data1       => ID_EX_readData1,
+      o_read_data2       => ID_EX_readData2,
+      o_immediate        => ID_EX_Immediate,
+      o_pc_plus4         => ID_EX_PCPlus4,
+      o_pc_plus_imm      => ID_EX_PCPlusImm,
+      o_rd               => ID_EX_rd,
+      o_alu_src          => ID_EX_ALUSrc,
+      o_alu_control      => ID_EX_ALUControl,
+      o_select_alu_out   => ID_EX_selectAluOut,
+      o_sign             => ID_EX_sign,
+      o_dir              => ID_EX_dir,
+      o_arith            => ID_EX_arith,
+      o_mem_write        => ID_EX_MemWrite,
+      o_select_data_size => ID_EX_selectDataSize,
+      o_reg_write        => ID_EX_RegWrite,
+      o_result_src       => ID_EX_ResultSrc,
+      o_halt             => ID_EX_Halt
+    );
 
-      -- ID/EX controls
-      ID_EX_ALUSrc         <= '0';
-      ID_EX_ALUControl     <= '0';
-      ID_EX_selectAluOut   <= (others => '0');
-      ID_EX_sign           <= '0';
-      ID_EX_dir            <= '0';
-      ID_EX_arith          <= '0';
-      ID_EX_MemWrite       <= '0';
-      ID_EX_selectDataSize <= (others => '0');
-      ID_EX_RegWrite       <= '0';
-      ID_EX_ResultSrc      <= (others => '0');
-      ID_EX_Halt           <= '0';
+  EX_MEM_reg : EX_MEM
+    port map (
+      i_clk              => iCLK,
+      i_rst              => iRST,
+      i_stall            => '0',
+      i_flush            => '0',
+      i_alu_result       => aluResult,
+      i_store_data       => ID_EX_readData2,
+      i_immediate        => ID_EX_Immediate,
+      i_pc_plus4         => ID_EX_PCPlus4,
+      i_pc_plus_imm      => ID_EX_PCPlusImm,
+      i_rd               => ID_EX_rd,
+      i_mem_write        => ID_EX_MemWrite,
+      i_select_data_size => ID_EX_selectDataSize,
+      i_sign             => ID_EX_sign,
+      i_reg_write        => ID_EX_RegWrite,
+      i_result_src       => ID_EX_ResultSrc,
+      i_halt             => ID_EX_Halt,
+      o_alu_result       => EX_MEM_ALUResult,
+      o_store_data       => EX_MEM_StoreData,
+      o_immediate        => EX_MEM_Immediate,
+      o_pc_plus4         => EX_MEM_PCPlus4,
+      o_pc_plus_imm      => EX_MEM_PCPlusImm,
+      o_rd               => EX_MEM_rd,
+      o_mem_write        => EX_MEM_MemWrite,
+      o_select_data_size => EX_MEM_selectDataSize,
+      o_sign             => EX_MEM_sign,
+      o_reg_write        => EX_MEM_RegWrite,
+      o_result_src       => EX_MEM_ResultSrc,
+      o_halt             => EX_MEM_Halt
+    );
 
-      -- EX/MEM datapath reset
-      EX_MEM_ALUResult <= (others => '0');
-      EX_MEM_StoreData <= (others => '0');
-      EX_MEM_Immediate <= (others => '0');
-      EX_MEM_rd        <= (others => '0');
-
-      -- EX/MEM controls
-      EX_MEM_MemWrite       <= '0';
-      EX_MEM_selectDataSize <= (others => '0');
-      EX_MEM_sign           <= '0';
-      EX_MEM_RegWrite       <= '0';
-      EX_MEM_ResultSrc      <= (others => '0');
-      EX_MEM_Halt           <= '0';
-
-      -- MEM/WB datapath reset
-      MEM_WB_ALUResult <= (others => '0');
-      MEM_WB_LoadData  <= (others => '0');
-      MEM_WB_Immediate <= (others => '0');
-      MEM_WB_rd        <= (others => '0');
-
-      -- MEM/WB controls
-      MEM_WB_RegWrite  <= '0';
-      MEM_WB_ResultSrc <= (others => '0');
-      MEM_WB_Halt      <= '0';
-
-    elsif rising_edge(iCLK) then
-
-      -- IF -> ID datapath
-      if iInstLd = '0' and s_PC_Redirect = '0' then
-        IF_ID_Instruction <= s_Inst;
-        IF_ID_PC          <= s_PC;
-        IF_ID_PCPlus4     <= PCPlusFour;
-      else
-        IF_ID_Instruction <= x"00000013";
-        IF_ID_PC          <= (others => '0');
-        IF_ID_PCPlus4     <= (others => '0');
-      end if;
-
-      -- ID -> EX datapath
-      ID_EX_readData1 <= readData1;
-      ID_EX_readData2 <= readData2;
-      ID_EX_Immediate <= pc_addr_imm;
-      ID_EX_rd        <= IF_ID_Instruction(11 downto 7);
-
-      -- ID -> EX PC-related datapath
-      ID_EX_PCPlus4   <= IF_ID_PCPlus4;
-      ID_EX_PCPlusImm <= std_logic_vector(unsigned(IF_ID_PC) + unsigned(pc_addr_imm));
-
-      -- ID -> EX
-      ID_EX_ALUSrc         <= ALUSrc;
-      ID_EX_ALUControl     <= ALUControl;
-      ID_EX_selectAluOut   <= s_selectAluOut;
-      ID_EX_sign           <= s_sign;
-      ID_EX_dir            <= s_dir;
-      ID_EX_arith          <= s_arith;
-      ID_EX_MemWrite       <= ID_MemWrite;
-      ID_EX_selectDataSize <= s_selectDataSize;
-      ID_EX_RegWrite       <= ID_RegWrite;
-      ID_EX_ResultSrc      <= ResultSrc;
-      ID_EX_Halt           <= ID_Halt;
-
-      -- EX -> MEM datapath
-      EX_MEM_ALUResult <= aluResult;
-      EX_MEM_StoreData <= ID_EX_readData2;
-      EX_MEM_Immediate <= ID_EX_Immediate;
-      EX_MEM_rd        <= ID_EX_rd;
-
-      -- EX -> MEM PC-related datapath
-      EX_MEM_PCPlus4   <= ID_EX_PCPlus4;
-      EX_MEM_PCPlusImm <= ID_EX_PCPlusImm;
-
-      -- EX -> MEM
-      EX_MEM_MemWrite       <= ID_EX_MemWrite;
-      EX_MEM_selectDataSize <= ID_EX_selectDataSize;
-      EX_MEM_sign           <= ID_EX_sign;
-      EX_MEM_RegWrite       <= ID_EX_RegWrite;
-      EX_MEM_ResultSrc      <= ID_EX_ResultSrc;
-      EX_MEM_Halt           <= ID_EX_Halt;
-
-      -- MEM -> WB datapath
-      MEM_WB_ALUResult <= EX_MEM_ALUResult;
-      MEM_WB_LoadData  <= s_dataFromMemory;
-      MEM_WB_Immediate <= EX_MEM_Immediate;
-      MEM_WB_rd        <= EX_MEM_rd;
-
-      -- MEM -> WB PC-related datapath
-      MEM_WB_PCPlus4   <= EX_MEM_PCPlus4;
-      MEM_WB_PCPlusImm <= EX_MEM_PCPlusImm;
-
-      -- MEM -> WB
-      MEM_WB_RegWrite  <= EX_MEM_RegWrite;
-      MEM_WB_ResultSrc <= EX_MEM_ResultSrc;
-      MEM_WB_Halt      <= EX_MEM_Halt;
-
-    end if;
-  end process;
+  MEM_WB_reg : MEM_WB
+    port map (
+      i_clk         => iCLK,
+      i_rst         => iRST,
+      i_stall       => '0',
+      i_flush       => '0',
+      i_alu_result  => EX_MEM_ALUResult,
+      i_load_data   => s_dataFromMemory,
+      i_immediate   => EX_MEM_Immediate,
+      i_pc_plus4    => EX_MEM_PCPlus4,
+      i_pc_plus_imm => EX_MEM_PCPlusImm,
+      i_rd          => EX_MEM_rd,
+      i_reg_write   => EX_MEM_RegWrite,
+      i_result_src  => EX_MEM_ResultSrc,
+      i_halt        => EX_MEM_Halt,
+      o_alu_result  => MEM_WB_ALUResult,
+      o_load_data   => MEM_WB_LoadData,
+      o_immediate   => MEM_WB_Immediate,
+      o_pc_plus4    => MEM_WB_PCPlus4,
+      o_pc_plus_imm => MEM_WB_PCPlusImm,
+      o_rd          => MEM_WB_rd,
+      o_reg_write   => MEM_WB_RegWrite,
+      o_result_src  => MEM_WB_ResultSrc,
+      o_halt        => MEM_WB_Halt
+    );
 
   -- RISC-V does not have hardware overflow detection.
   s_Ovfl <= '0';
@@ -483,7 +538,7 @@ begin
       reset            => iRST,
       o_pc             => s_PC,
       o_pc_plus4       => PCPlusFour,
-      o_pc_plus_imm    => s_PCPlusImm,
+      o_pc_plus_imm    => open,
       o_redirect       => s_PC_Redirect
     );
 
