@@ -16,7 +16,11 @@ entity ID_EX is
     i_reg_write                          : in std_logic;
     i_result_src                         : in std_logic_vector(2 downto 0);
     i_halt                               : in std_logic;
+    i_rs1, i_rs2                           : in  std_logic_vector(4 downto 0);
+    i_uses_rs1, i_uses_rs2                : in  std_logic;
 
+    o_rs1, o_rs2                         : out std_logic_vector(4 downto 0);
+    o_uses_rs1, o_uses_rs2                   : out std_logic;
     o_read_data1, o_read_data2, o_immediate : out std_logic_vector(31 downto 0);
     o_pc_plus4, o_pc_plus_imm              : out std_logic_vector(31 downto 0);
     o_rd                                 : out std_logic_vector(4 downto 0);
@@ -53,6 +57,10 @@ begin
       o_reg_write        <= '0';
       o_result_src       <= (others => '0');
       o_halt             <= '0';
+      o_rs1              <= (others => '0');
+      o_rs2              <= (others => '0');
+      o_uses_rs1         <= '0';
+      o_uses_rs2         <= '0';
     end procedure clear_stage;
   begin
     if i_rst = '1' then
@@ -78,6 +86,10 @@ begin
         o_reg_write        <= i_reg_write;
         o_result_src       <= i_result_src;
         o_halt             <= i_halt;
+        o_rs1              <= i_rs1;
+        o_rs2              <= i_rs2;
+        o_uses_rs1         <= i_uses_rs1;
+        o_uses_rs2         <= i_uses_rs2;
       end if;
     end if;
   end process;

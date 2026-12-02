@@ -2,6 +2,7 @@
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 
+
 entity ControlUnit is
     port (
         i_Instruction    : in std_logic_vector(31 downto 0);
@@ -17,7 +18,11 @@ entity ControlUnit is
         o_selectDataSize : out std_logic_vector(1 downto 0);
         o_selectAluOut   : out std_logic_vector(2 downto 0);
         o_dir            : out std_logic;
-        o_arith          : out std_logic
+        o_arith                : out std_logic;
+        o_uses_rs1             : out std_logic;
+        o_uses_rs2             : out std_logic;
+        o_needs_operands_in_id : out std_logic;
+        o_halt                 : out std_logic
     );
 end ControlUnit;
 
@@ -313,5 +318,12 @@ begin
 
     -- Arithmetic shift enable
     o_arith <= isSRA or isSRAI;
+
+    -- Operand use for hazard detection and forwarding
+    o_uses_rs1 <= isRType or isIType or isLoad or isStore or isBranch or isJALR;
+    o_uses_rs2 <= isRType or isStore or isBranch;
+    o_needs_operands_in_id <= isBranch or isJALR;
+
+    o_halt <= '1' when i_Instruction = x"10500073" else '0';
 
 end Dataflow;

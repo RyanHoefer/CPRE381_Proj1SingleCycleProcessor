@@ -21,6 +21,7 @@ use IEEE.numeric_std.all;
 
 library work;
 use work.RISCV_types.all;
+use work.mux_types.input_array;
 
 entity RISCV_Processor is
   generic(N : integer := DATA_WIDTH);
@@ -89,13 +90,18 @@ architecture structureTopLevel of RISCV_Processor is
       o_selectDataSize : out std_logic_vector(1 downto 0);
       o_selectAluOut   : out std_logic_vector(2 downto 0);
       o_dir            : out std_logic;
-      o_arith          : out std_logic
+      o_arith                : out std_logic;
+      o_uses_rs1             : out std_logic;
+      o_uses_rs2             : out std_logic;
+      o_needs_operands_in_id : out std_logic;
+      o_halt                 : out std_logic
     );
   end component;
 
   component FetchModule is
     generic(N : integer := 32);
     port(
+      i_stall          : in std_logic;
       i_rs1_data       : in std_logic_vector(31 downto 0);
       i_rs2_data       : in std_logic_vector(31 downto 0);
       i_instruction    : in std_logic_vector(31 downto 0);
@@ -123,6 +129,37 @@ architecture structureTopLevel of RISCV_Processor is
       o_data2       : out std_logic_vector(31 downto 0)
     );
   end component;
+
+    component mux_32t1 is
+    port (
+      D_IN    : in  input_array;
+      SEL     : in  std_logic_vector(4 downto 0);
+      MUX_OUT : out std_logic_vector(31 downto 0)
+    );
+  end component;
+
+  component mux2t1_N is
+    generic (N : integer := 16);
+    port (
+      i_S          : in  std_logic;
+      i_D0, i_D1  : in  std_logic_vector(N-1 downto 0);
+      o_O          : out std_logic_vector(N-1 downto 0)
+    );
+  end component;
+
+  component invg is
+    port (i_A : in std_logic; o_F : out std_logic);
+  end component;
+
+  component andg2 is
+    port (i_A, i_B : in std_logic; o_F : out std_logic);
+  end component;
+
+  component org2 is
+    port (i_A, i_B : in std_logic; o_F : out std_logic);
+  end component;
+
+  signal s_NotInstLd, s_RegFileClk : std_logic;
 
   component ImmediateGenerator is
     port(
@@ -212,6 +249,8 @@ component ID_EX is
     i_reg_write                           : in std_logic;
     i_result_src                          : in std_logic_vector(2 downto 0);
     i_halt                                : in std_logic;
+    i_rs1, i_rs2                          : in  std_logic_vector(4 downto 0);
+    i_uses_rs1, i_uses_rs2                : in  std_logic;
 
     o_read_data1, o_read_data2, o_immediate : out std_logic_vector(31 downto 0);
     o_pc_plus4, o_pc_plus_imm               : out std_logic_vector(31 downto 0);
@@ -223,7 +262,9 @@ component ID_EX is
     o_select_data_size                    : out std_logic_vector(1 downto 0);
     o_reg_write                           : out std_logic;
     o_result_src                          : out std_logic_vector(2 downto 0);
-    o_halt                                : out std_logic
+    o_halt                                : out std_logic;
+    o_rs1, o_rs2                         : out std_logic_vector(4 downto 0);
+    o_uses_rs1, o_uses_rs2                : out std_logic
   );
 end component ID_EX;
 
@@ -270,6 +311,52 @@ component MEM_WB is
     o_halt                                : out std_logic
   );
 end component MEM_WB;
+
+  component HazardDetectionUnit is
+    port (
+      i_id_rs1, i_id_rs2        : in  std_logic_vector(4 downto 0);
+      i_id_uses_rs1             : in  std_logic;
+      i_id_uses_rs2             : in  std_logic;
+      i_id_needs_operands_in_id : in  std_logic;
+      i_ex_rd                  : in  std_logic_vector(4 downto 0);
+      i_ex_reg_write           : in  std_logic;
+      i_ex_result_src          : in  std_logic_vector(2 downto 0);
+      i_mem_rd                 : in  std_logic_vector(4 downto 0);
+      i_mem_reg_write          : in  std_logic;
+      o_stall_id               : out std_logic
+    );
+  end component;
+
+  component ForwardingUnit is
+    port (
+      i_ex_rs1, i_ex_rs2       : in  std_logic_vector(4 downto 0);
+      i_ex_uses_rs1            : in  std_logic;
+      i_ex_uses_rs2            : in  std_logic;
+      i_mem_rd                : in  std_logic_vector(4 downto 0);
+      i_mem_reg_write          : in  std_logic;
+      i_mem_result_src         : in  std_logic_vector(2 downto 0);
+      i_wb_rd                 : in  std_logic_vector(4 downto 0);
+      i_wb_reg_write           : in  std_logic;
+      o_forward_a, o_forward_b : out std_logic_vector(1 downto 0)
+    );
+  end component;
+
+  component mux4t1_N is
+  generic (N : integer := 16);
+    port (
+      i_S                   : in  std_logic_vector(1 downto 0);
+      i_D0, i_D1, i_D2, i_D3 : in  std_logic_vector(N-1 downto 0);
+      o_O                   : out std_logic_vector(N-1 downto 0)
+    );
+  end component;
+
+  signal s_EX_rs1_value, s_EX_rs2_value : std_logic_vector(31 downto 0);
+
+  signal s_ForwardA, s_ForwardB : std_logic_vector(1 downto 0);
+  signal s_MEM_ForwardValue : std_logic_vector(31 downto 0);
+
+  signal s_Stall_ID : std_logic;
+  signal s_ID_UsesRS1, s_ID_UsesRS2 : std_logic;
 
   -- =============================================================
   -- PART 2: Software-scheduled pipeline CONTROL declarations
@@ -360,27 +447,27 @@ end component MEM_WB;
   signal s_IF_ID_Flush : std_logic;
   signal s_ID_PCPlusImm : std_logic_vector(31 downto 0);
 
+  signal ID_EX_rs1, ID_EX_rs2         : std_logic_vector(4 downto 0);
+  signal ID_EX_usesRS1, ID_EX_usesRS2 : std_logic;
+
+  signal s_ID_NeedsOperandsInID : std_logic;
+
 begin
 
   -- ============================================================
   -- PART 2: Clocked Pipeline Control Registers
   -- ============================================================
 
-  -- Detect WFI in the decode stage
-  ID_Halt <= '1' when IF_ID_Instruction = x"10500073" else '0';
-
   MEM_MemWriteEnable <= EX_MEM_MemWrite and not iInstLd;
 
     s_IF_ID_Flush <= '0' when iInstLd = '0' and s_PC_Redirect = '0'
                    else '1';
 
-  s_ID_PCPlusImm <= std_logic_vector(unsigned(IF_ID_PC) + unsigned(pc_addr_imm));
-
   IF_ID_reg : IF_ID
     port map (
       i_clk         => iCLK,
       i_rst         => iRST,
-      i_stall       => '0',
+      i_stall       => s_Stall_ID,
       i_flush       => s_IF_ID_Flush,
       i_instruction => s_Inst,
       i_pc          => s_PC,
@@ -395,7 +482,7 @@ begin
       i_clk              => iCLK,
       i_rst              => iRST,
       i_stall            => '0',
-      i_flush            => '0',
+      i_flush            => s_Stall_ID,
       i_read_data1       => readData1,
       i_read_data2       => readData2,
       i_immediate        => pc_addr_imm,
@@ -413,6 +500,10 @@ begin
       i_reg_write        => ID_RegWrite,
       i_result_src       => ResultSrc,
       i_halt             => ID_Halt,
+      i_rs1              => s_rs1,
+      i_rs2              => s_rs2,
+      i_uses_rs1         => s_ID_UsesRS1,
+      i_uses_rs2         => s_ID_UsesRS2,
       o_read_data1       => ID_EX_readData1,
       o_read_data2       => ID_EX_readData2,
       o_immediate        => ID_EX_Immediate,
@@ -429,7 +520,11 @@ begin
       o_select_data_size => ID_EX_selectDataSize,
       o_reg_write        => ID_EX_RegWrite,
       o_result_src       => ID_EX_ResultSrc,
-      o_halt             => ID_EX_Halt
+      o_halt             => ID_EX_Halt,
+      o_rs1              => ID_EX_rs1,
+      o_rs2              => ID_EX_rs2,
+      o_uses_rs1         => ID_EX_usesRS1,
+      o_uses_rs2         => ID_EX_usesRS2
     );
 
   EX_MEM_reg : EX_MEM
@@ -439,7 +534,7 @@ begin
       i_stall            => '0',
       i_flush            => '0',
       i_alu_result       => aluResult,
-      i_store_data       => ID_EX_readData2,
+      i_store_data => s_EX_rs2_value,
       i_immediate        => ID_EX_Immediate,
       i_pc_plus4         => ID_EX_PCPlus4,
       i_pc_plus_imm      => ID_EX_PCPlusImm,
@@ -490,6 +585,58 @@ begin
       o_halt        => MEM_WB_Halt
     );
 
+  HazardDetection : HazardDetectionUnit
+    port map (
+      i_id_rs1                 => s_rs1,
+      i_id_rs2                 => s_rs2,
+      i_id_uses_rs1            => s_ID_UsesRS1,
+      i_id_uses_rs2            => s_ID_UsesRS2,
+      i_id_needs_operands_in_id => s_ID_NeedsOperandsInID,
+      i_ex_rd                  => ID_EX_rd,
+      i_ex_reg_write           => ID_EX_RegWrite,
+      i_ex_result_src          => ID_EX_ResultSrc,
+      i_mem_rd                 => EX_MEM_rd,
+      i_mem_reg_write          => EX_MEM_RegWrite,
+      o_stall_id               => s_Stall_ID
+    );
+
+  Forwarding : ForwardingUnit
+    port map (
+      i_ex_rs1         => ID_EX_rs1,
+      i_ex_rs2         => ID_EX_rs2,
+      i_ex_uses_rs1    => ID_EX_usesRS1,
+      i_ex_uses_rs2    => ID_EX_usesRS2,
+      i_mem_rd         => EX_MEM_rd,
+      i_mem_reg_write  => EX_MEM_RegWrite,
+      i_mem_result_src => EX_MEM_ResultSrc,
+      i_wb_rd          => MEM_WB_rd,
+      i_wb_reg_write   => WB_RegWriteEnable,
+      o_forward_a      => s_ForwardA,
+      o_forward_b      => s_ForwardB
+    );
+
+  ForwardMuxA : mux4t1_N
+    generic map (N => 32)
+    port map (
+      i_S  => s_ForwardA,
+      i_D0 => ID_EX_readData1,
+      i_D1 => writeData,
+      i_D2 => s_MEM_ForwardValue,
+      i_D3 => (others => '0'),
+      o_O  => s_EX_rs1_value
+    );
+
+  ForwardMuxB : mux4t1_N
+    generic map (N => 32)
+    port map (
+      i_S  => s_ForwardB,
+      i_D0 => ID_EX_readData2,
+      i_D1 => writeData,
+      i_D2 => s_MEM_ForwardValue,
+      i_D3 => (others => '0'),
+      o_O  => s_EX_rs2_value
+    );
+
   -- RISC-V does not have hardware overflow detection.
   s_Ovfl <= '0';
 
@@ -504,9 +651,14 @@ begin
   WB_RegWriteEnable <= MEM_WB_RegWrite and not iInstLd;
 
   -- Instruction memory address selection
-  with iInstLd select
-    s_IMemAddr <= s_PC when '0',
-                  iInstAddr when others;
+    InstructionAddressMux : mux2t1_N
+    generic map (N => 32)
+    port map (
+      i_S  => iInstLd,
+      i_D0 => s_PC,
+      i_D1 => iInstAddr,
+      o_O  => s_IMemAddr
+    );
 
   -- Tariq: Connected all new Control Unit signals
   -- to the existing processor datapath.
@@ -523,12 +675,17 @@ begin
       o_selectDataSize => s_selectDataSize,
       o_selectAluOut   => s_selectAluOut,
       o_dir            => s_dir,
-      o_arith          => s_arith
+      o_arith                => s_arith,
+      o_uses_rs1             => s_ID_UsesRS1,
+      o_uses_rs2             => s_ID_UsesRS2,
+      o_needs_operands_in_id => s_ID_NeedsOperandsInID,
+      o_halt                 => ID_Halt
     );
 
   -- Fetch Module
   RyanFetchModule: FetchModule
     port map(
+      i_stall          => s_Stall_ID,
       i_instruction    => IF_ID_Instruction,
       i_rs1_data       => readData1,
       i_rs2_data       => readData2,
@@ -538,7 +695,7 @@ begin
       reset            => iRST,
       o_pc             => s_PC,
       o_pc_plus4       => PCPlusFour,
-      o_pc_plus_imm    => open,
+      o_pc_plus_imm    => s_ID_PCPlusImm,
       o_redirect       => s_PC_Redirect
     );
 
@@ -576,8 +733,8 @@ begin
   ALU_inst: ALU
     generic map(N => N)
     port map(
-      rs1            => ID_EX_readData1,
-      rs2            => ID_EX_readData2,
+      rs1 => s_EX_rs1_value,
+      rs2 => s_EX_rs2_value,
       i_imm          => ID_EX_Immediate,
       i_selectOutput => ID_EX_selectAluOut,
       i_aluSrc       => ID_EX_ALUSrc,
@@ -642,14 +799,34 @@ begin
   -- Detect WFI instruction
   s_Halt <= MEM_WB_Halt;
 
+  -- Select the MEM-stage result for forwarding
+  MEM_ResultMux : mux_32t1
+    port map (
+      SEL => "00" & EX_MEM_ResultSrc,
+      D_IN => (
+        0 => EX_MEM_ALUResult,
+        2 => EX_MEM_Immediate,
+        3 => EX_MEM_PCPlus4,
+        4 => EX_MEM_PCPlusImm,
+        others => (others => '0')
+      ),
+      MUX_OUT => s_MEM_ForwardValue
+    );
+
   -- Tariq: Expanded writeback to five sources
   -- for LUI, jumps, and AUIPC.
-  with MEM_WB_ResultSrc select
-    writeData <= MEM_WB_ALUResult when "000",
-                 MEM_WB_LoadData  when "001",
-                 MEM_WB_Immediate when "010",
-                 MEM_WB_PCPlus4   when "011",
-                 MEM_WB_PCPlusImm when "100",
-                 (others => '0')  when others;
+  WB_ResultMux : mux_32t1
+    port map (
+      SEL => "00" & MEM_WB_ResultSrc,
+      D_IN => (
+        0 => MEM_WB_ALUResult,
+        1 => MEM_WB_LoadData,
+        2 => MEM_WB_Immediate,
+        3 => MEM_WB_PCPlus4,
+        4 => MEM_WB_PCPlusImm,
+        others => (others => '0')
+      ),
+      MUX_OUT => writeData
+    );
 
 end structureTopLevel;

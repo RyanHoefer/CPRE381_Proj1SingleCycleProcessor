@@ -73,6 +73,14 @@ begin
       i_reg_write        => s_id_active,
       i_result_src       => (others => '0'),
       i_halt             => s_id_active,
+      i_rs1              => (others => '0'),
+      i_rs2              => (others => '0'),
+      i_uses_rs1         => '0',
+      i_uses_rs2         => '0',
+      o_rs1              => open,
+      o_rs2              => open,
+      o_uses_rs1         => open,
+      o_uses_rs2         => open,
       o_read_data1       => open,
       o_read_data2       => open,
       o_immediate        => open,
@@ -333,7 +341,7 @@ begin
       severity failure;
 
     report "Individual stall tests passed" severity note;
-    
+
     -------------------------------------------------------------------------------------------------------
     -- Test 4
     -- Individual Flushes: Flush each register individually with live data in it.

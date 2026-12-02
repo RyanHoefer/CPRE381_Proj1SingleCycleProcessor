@@ -24,7 +24,11 @@ architecture mixed of tb_ControlUnit is
             o_selectDataSize : out std_logic_vector(1 downto 0);
             o_selectAluOut   : out std_logic_vector(2 downto 0);
             o_dir            : out std_logic;
-            o_arith          : out std_logic
+            o_arith                : out std_logic;
+            o_uses_rs1             : out std_logic;
+            o_uses_rs2             : out std_logic;
+            o_needs_operands_in_id : out std_logic;
+            o_halt                 : out std_logic
         );
     end component;
 
@@ -60,7 +64,11 @@ begin
             o_selectDataSize => selectDataSize,
             o_selectAluOut   => selectAluOut,
             o_dir            => dir,
-            o_arith          => arith
+            o_arith                => arith,
+            o_uses_rs1             => open,
+            o_uses_rs2             => open,
+            o_needs_operands_in_id => open,
+            o_halt                 => open
         );
 
     -- Clock used only as a waveform timing reference.
