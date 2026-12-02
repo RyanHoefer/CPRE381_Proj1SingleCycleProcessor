@@ -50,7 +50,6 @@ _start:
 
 pass:
     addi a0, x0, 1
-    wfi
 
 fail:
     addi a0, x0, 0
