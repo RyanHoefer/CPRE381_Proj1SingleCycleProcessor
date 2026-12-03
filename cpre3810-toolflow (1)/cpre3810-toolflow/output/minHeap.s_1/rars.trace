@@ -1,0 +1,44 @@
+[inst #1] addi x11,x0,15
+Register Write to Reg: 0x0B Val: 0x0000000F
+[inst #2] lui x10,65552
+Register Write to Reg: 0x0A Val: 0x10010000
+[inst #3] addi x16,x0,100
+Register Write to Reg: 0x10 Val: 0x00000064
+[inst #4] addi x12,x0,5
+Register Write to Reg: 0x0C Val: 0x00000005
+[inst #5] sw x11,0(x10)
+Memory Write to Addr: 0x10010000 Val: 0x0000000F
+[inst #6] lw x13,0(x10)
+Register Write to Reg: 0x0D Val: 0x0000000F
+[inst #7] addi x0,x0,0
+Register Write to Reg: 0x00 Val: 0x00000000
+[inst #8] addi x0,x0,0
+Register Write to Reg: 0x00 Val: 0x00000000
+[inst #9] add x14,x13,x12
+Register Write to Reg: 0x0E Val: 0x00000014
+[inst #10] addi x0,x0,0
+Register Write to Reg: 0x00 Val: 0x00000000
+[inst #11] add x17,x11,x12
+Register Write to Reg: 0x11 Val: 0x00000014
+[inst #12] sub x15,x14,x11
+Register Write to Reg: 0x0F Val: 0x00000005
+[inst #13] addi x0,x0,0
+Register Write to Reg: 0x00 Val: 0x00000000
+[inst #14] sw x17,4(x10)
+Memory Write to Addr: 0x10010004 Val: 0x00000014
+[inst #15] beq x14,x11,28
+[inst #16] addi x0,x0,0
+Register Write to Reg: 0x00 Val: 0x00000000
+[inst #17] addi x18,x14,1
+Register Write to Reg: 0x12 Val: 0x00000015
+[inst #18] lw x19,4(x10)
+Register Write to Reg: 0x13 Val: 0x00000014
+[inst #19] addi x0,x0,0
+Register Write to Reg: 0x00 Val: 0x00000000
+[inst #20] addi x0,x0,0
+Register Write to Reg: 0x00 Val: 0x00000000
+[inst #21] add x20,x19,x18
+Register Write to Reg: 0x14 Val: 0x00000029
+[inst #22] wfi 
+
+Program terminated by dropping off the bottom.

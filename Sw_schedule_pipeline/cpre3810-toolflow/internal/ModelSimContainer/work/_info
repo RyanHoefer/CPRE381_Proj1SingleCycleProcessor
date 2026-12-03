@@ -10,12 +10,12 @@ z2
 cModel Technology
 d/home/almaaini/CPRE3810/CPRE381_Proj1SingleCycleProcessor/cpre3810-toolflow (1)/cpre3810-toolflow
 Eadder
-Z0 w1793214223
+Z0 w1796087480
 Z1 DPx4 ieee 11 numeric_std 0 22 m=kP7jRZW]kY;6MU;0z<22
 Z2 DPx3 std 6 textio 0 22 <UlP6K1@RDQa_MJ[:UEnP2
 Z3 DPx4 ieee 14 std_logic_1164 0 22 TDbGXLH=YSoj9JRY2gkNY0
-!i122 79
-Z4 d/home/rhoefer/cpre3810/CPRE381_Proj1SingleCycleProcessor/cpre3810-toolflow (1)/cpre3810-toolflow
+!i122 84
+Z4 d/home/rhoefer/cpre3810/CPRE381_Proj1SingleCycleProcessor/Sw_schedule_pipeline/cpre3810-toolflow
 Z5 8proj/src/TopLevel/ALU/Adder.vhd
 Z6 Fproj/src/TopLevel/ALU/Adder.vhd
 l0
@@ -24,39 +24,39 @@ Vf0YHQH_Hdf;GBi4RVS3Mb2
 !s100 kfPW^o^7FEWRe`V][JAj@0
 Z7 OL;C;2026.2;84
 33
-Z8 !s110 1794450452
+Z8 !s110 1796264279
 !i10b 1
-Z9 !s108 1794450452.000000
-Z10 !s90 -2008|-work|internal/ModelSimContainer/work|proj/src/RISCV_types.vhd|internal/testpy/tb.vhd|proj/src/extender_N.vhd|proj/src/RISCV_types.vhd|proj/src/TopLevel/RISCV_Processor_part2.vhd|proj/src/TopLevel/Formatters/LoadFormatter.vhd|proj/src/TopLevel/Formatters/StoreFormatter.vhd|proj/src/TopLevel/ALU/addsub_N_for_alu.vhd|proj/src/TopLevel/ALU/or_N.vhd|proj/src/TopLevel/ALU/and_N.vhd|proj/src/TopLevel/ALU/adder_N.vhd|proj/src/TopLevel/ALU/Adder.vhd|proj/src/TopLevel/ALU/ALU.vhd|proj/src/TopLevel/ALU/fulladder.vhd|proj/src/TopLevel/ALU/xor_N.vhd|proj/src/TopLevel/ALU/onescomp_N.vhd|proj/src/TopLevel/ALU/barrelshifter_Tariq.vhd|proj/src/TopLevel/ControlUnit/ControlUnit_Tariq.vhd|proj/src/TopLevel/Fetch/FetchModule_Part2.vhd|proj/src/TopLevel/ImmediateGenerator/ImmediateGenerator.vhd|proj/src/TopLevel/RegisterFile/decoder_5t32.vhd|proj/src/TopLevel/RegisterFile/register_file.vhd|proj/src/TopLevel/RegisterFile/register_N.vhd|proj/src/TopLevel/BasicGates/dffg.vhd|proj/src/TopLevel/BasicGates/org2.vhd|proj/src/TopLevel/BasicGates/mem.vhd|proj/src/TopLevel/BasicGates/andg2.vhd|proj/src/TopLevel/BasicGates/xorg2.vhd|proj/src/TopLevel/BasicGates/invg.vhd|proj/src/TopLevel/Muxes/mux_32t1.vhd|proj/src/TopLevel/Muxes/mux4t1_N.vhd|proj/src/TopLevel/Muxes/mux2t1_N.vhd|proj/src/TopLevel/Muxes/mux2t1.vhd|
-!s107 proj/src/TopLevel/Muxes/mux2t1.vhd|proj/src/TopLevel/Muxes/mux2t1_N.vhd|proj/src/TopLevel/Muxes/mux4t1_N.vhd|proj/src/TopLevel/Muxes/mux_32t1.vhd|proj/src/TopLevel/BasicGates/invg.vhd|proj/src/TopLevel/BasicGates/xorg2.vhd|proj/src/TopLevel/BasicGates/andg2.vhd|proj/src/TopLevel/BasicGates/mem.vhd|proj/src/TopLevel/BasicGates/org2.vhd|proj/src/TopLevel/BasicGates/dffg.vhd|proj/src/TopLevel/RegisterFile/register_N.vhd|proj/src/TopLevel/RegisterFile/register_file.vhd|proj/src/TopLevel/RegisterFile/decoder_5t32.vhd|proj/src/TopLevel/ImmediateGenerator/ImmediateGenerator.vhd|proj/src/TopLevel/Fetch/FetchModule_Part2.vhd|proj/src/TopLevel/ControlUnit/ControlUnit_Tariq.vhd|proj/src/TopLevel/ALU/barrelshifter_Tariq.vhd|proj/src/TopLevel/ALU/onescomp_N.vhd|proj/src/TopLevel/ALU/xor_N.vhd|proj/src/TopLevel/ALU/fulladder.vhd|proj/src/TopLevel/ALU/ALU.vhd|proj/src/TopLevel/ALU/Adder.vhd|proj/src/TopLevel/ALU/adder_N.vhd|proj/src/TopLevel/ALU/and_N.vhd|proj/src/TopLevel/ALU/or_N.vhd|proj/src/TopLevel/ALU/addsub_N_for_alu.vhd|proj/src/TopLevel/Formatters/StoreFormatter.vhd|proj/src/TopLevel/Formatters/LoadFormatter.vhd|proj/src/TopLevel/RISCV_Processor_part2.vhd|proj/src/extender_N.vhd|internal/testpy/tb.vhd|proj/src/RISCV_types.vhd|
+Z9 !s108 1796264279.000000
+Z10 !s90 -2008|-work|internal/ModelSimContainer/work|proj/src/RISCV_types.vhd|internal/testpy/tb.vhd|proj/src/extender_N.vhd|proj/src/RISCV_types.vhd|proj/src/TopLevel/RISCV_Processor_part2.vhd|proj/src/TopLevel/Fetch/FetchModule_Part2.vhd|proj/src/TopLevel/RegisterFile/decoder_5t32.vhd|proj/src/TopLevel/RegisterFile/register_N.vhd|proj/src/TopLevel/RegisterFile/register_file.vhd|proj/src/TopLevel/ALU/onescomp_N.vhd|proj/src/TopLevel/ALU/barrelshifter_Tariq.vhd|proj/src/TopLevel/ALU/or_N.vhd|proj/src/TopLevel/ALU/fulladder.vhd|proj/src/TopLevel/ALU/xor_N.vhd|proj/src/TopLevel/ALU/addsub_N_for_alu.vhd|proj/src/TopLevel/ALU/ALU.vhd|proj/src/TopLevel/ALU/and_N.vhd|proj/src/TopLevel/ALU/Adder.vhd|proj/src/TopLevel/ALU/adder_N.vhd|proj/src/TopLevel/BasicGates/xorg2.vhd|proj/src/TopLevel/BasicGates/invg.vhd|proj/src/TopLevel/BasicGates/mem.vhd|proj/src/TopLevel/BasicGates/org2.vhd|proj/src/TopLevel/BasicGates/dffg.vhd|proj/src/TopLevel/BasicGates/andg2.vhd|proj/src/TopLevel/ImmediateGenerator/ImmediateGenerator.vhd|proj/src/TopLevel/ControlUnit/ControlUnit_Tariq.vhd|proj/src/TopLevel/Formatters/StoreFormatter.vhd|proj/src/TopLevel/Formatters/LoadFormatter.vhd|proj/src/TopLevel/Muxes/mux_32t1.vhd|proj/src/TopLevel/Muxes/mux4t1_N.vhd|proj/src/TopLevel/Muxes/mux2t1_N.vhd|proj/src/TopLevel/Muxes/mux2t1.vhd|
+Z11 !s107 proj/src/TopLevel/Muxes/mux2t1.vhd|proj/src/TopLevel/Muxes/mux2t1_N.vhd|proj/src/TopLevel/Muxes/mux4t1_N.vhd|proj/src/TopLevel/Muxes/mux_32t1.vhd|proj/src/TopLevel/Formatters/LoadFormatter.vhd|proj/src/TopLevel/Formatters/StoreFormatter.vhd|proj/src/TopLevel/ControlUnit/ControlUnit_Tariq.vhd|proj/src/TopLevel/ImmediateGenerator/ImmediateGenerator.vhd|proj/src/TopLevel/BasicGates/andg2.vhd|proj/src/TopLevel/BasicGates/dffg.vhd|proj/src/TopLevel/BasicGates/org2.vhd|proj/src/TopLevel/BasicGates/mem.vhd|proj/src/TopLevel/BasicGates/invg.vhd|proj/src/TopLevel/BasicGates/xorg2.vhd|proj/src/TopLevel/ALU/adder_N.vhd|proj/src/TopLevel/ALU/Adder.vhd|proj/src/TopLevel/ALU/and_N.vhd|proj/src/TopLevel/ALU/ALU.vhd|proj/src/TopLevel/ALU/addsub_N_for_alu.vhd|proj/src/TopLevel/ALU/xor_N.vhd|proj/src/TopLevel/ALU/fulladder.vhd|proj/src/TopLevel/ALU/or_N.vhd|proj/src/TopLevel/ALU/barrelshifter_Tariq.vhd|proj/src/TopLevel/ALU/onescomp_N.vhd|proj/src/TopLevel/RegisterFile/register_file.vhd|proj/src/TopLevel/RegisterFile/register_N.vhd|proj/src/TopLevel/RegisterFile/decoder_5t32.vhd|proj/src/TopLevel/Fetch/FetchModule_Part2.vhd|proj/src/TopLevel/RISCV_Processor_part2.vhd|proj/src/extender_N.vhd|internal/testpy/tb.vhd|proj/src/RISCV_types.vhd|
 !i113 0
-Z11 o-2008 -work internal/ModelSimContainer/work
-Z12 tExplicit 1 CvgOpt 0
+Z12 o-2008 -work internal/ModelSimContainer/work
+Z13 tExplicit 1 CvgOpt 0
 Abehavior
 R1
 R2
 R3
-Z13 DEx4 work 5 adder 0 22 f0YHQH_Hdf;GBi4RVS3Mb2
-!i122 79
+Z14 DEx4 work 5 adder 0 22 f0YHQH_Hdf;GBi4RVS3Mb2
+!i122 84
 l40
-Z14 L39 11
-Z15 V7SQJhlDKaH7I@TzZE0A3^3
-Z16 !s100 kZHIb07f4nb8HBjm2M1;`1
+Z15 L39 11
+Z16 V7SQJhlDKaH7I@TzZE0A3^3
+Z17 !s100 kZHIb07f4nb8HBjm2M1;`1
 R7
 33
 R8
 !i10b 1
 R9
 R10
-Z17 !s107 proj/src/TopLevel/Muxes/mux2t1.vhd|proj/src/TopLevel/Muxes/mux2t1_N.vhd|proj/src/TopLevel/Muxes/mux4t1_N.vhd|proj/src/TopLevel/Muxes/mux_32t1.vhd|proj/src/TopLevel/BasicGates/invg.vhd|proj/src/TopLevel/BasicGates/xorg2.vhd|proj/src/TopLevel/BasicGates/andg2.vhd|proj/src/TopLevel/BasicGates/mem.vhd|proj/src/TopLevel/BasicGates/org2.vhd|proj/src/TopLevel/BasicGates/dffg.vhd|proj/src/TopLevel/RegisterFile/register_N.vhd|proj/src/TopLevel/RegisterFile/register_file.vhd|proj/src/TopLevel/RegisterFile/decoder_5t32.vhd|proj/src/TopLevel/ImmediateGenerator/ImmediateGenerator.vhd|proj/src/TopLevel/Fetch/FetchModule_Part2.vhd|proj/src/TopLevel/ControlUnit/ControlUnit_Tariq.vhd|proj/src/TopLevel/ALU/barrelshifter_Tariq.vhd|proj/src/TopLevel/ALU/onescomp_N.vhd|proj/src/TopLevel/ALU/xor_N.vhd|proj/src/TopLevel/ALU/fulladder.vhd|proj/src/TopLevel/ALU/ALU.vhd|proj/src/TopLevel/ALU/Adder.vhd|proj/src/TopLevel/ALU/adder_N.vhd|proj/src/TopLevel/ALU/and_N.vhd|proj/src/TopLevel/ALU/or_N.vhd|proj/src/TopLevel/ALU/addsub_N_for_alu.vhd|proj/src/TopLevel/Formatters/StoreFormatter.vhd|proj/src/TopLevel/Formatters/LoadFormatter.vhd|proj/src/TopLevel/RISCV_Processor_part2.vhd|proj/src/extender_N.vhd|internal/testpy/tb.vhd|proj/src/RISCV_types.vhd|
-!i113 0
 R11
+!i113 0
 R12
+R13
 Eadder_n
 R0
 R2
 R3
-!i122 79
+!i122 84
 R4
 Z18 8proj/src/TopLevel/ALU/adder_N.vhd
 Z19 Fproj/src/TopLevel/ALU/adder_N.vhd
@@ -70,15 +70,15 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Astructural
 R2
 R3
 Z21 DEx4 work 7 adder_n 0 22 hWDk>g`eo_T:kHgbH>ldP3
-!i122 79
+!i122 84
 l39
 Z22 L28 29
 Z23 V=SQjGS?[J7@=IX=aBh5E83
@@ -89,18 +89,18 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Eaddsub_n_for_alu
-Z25 w1793161545
+R0
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z26 8proj/src/TopLevel/ALU/addsub_N_for_alu.vhd
-Z27 Fproj/src/TopLevel/ALU/addsub_N_for_alu.vhd
+Z25 8proj/src/TopLevel/ALU/addsub_N_for_alu.vhd
+Z26 Fproj/src/TopLevel/ALU/addsub_N_for_alu.vhd
 l0
 R20
 V3e64eHKzz37CSMc522`jH1
@@ -111,35 +111,35 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Astructural
 R2
 R3
-Z28 DEx4 work 16 addsub_n_for_alu 0 22 3e64eHKzz37CSMc522`jH1
-!i122 79
+Z27 DEx4 work 16 addsub_n_for_alu 0 22 3e64eHKzz37CSMc522`jH1
+!i122 84
 l58
-Z29 L28 54
-Z30 V?=B7lgGTB8z>7dA4H8k>h2
-Z31 !s100 G5[ZOeX_3n8>db<Q2e[ZI3
+Z28 L28 54
+Z29 V?=B7lgGTB8z>7dA4H8k>h2
+Z30 !s100 G5[ZOeX_3n8>db<Q2e[ZI3
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Eaddsub_n_with_imm
-Z32 w1792087135
+Z31 w1792087135
 R2
 R3
 !i122 61
-R4
+Z32 d/home/rhoefer/cpre3810/CPRE381_Proj1SingleCycleProcessor/cpre3810-toolflow (1)/cpre3810-toolflow
 Z33 8proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/addsub_N_with_imm.vhd
 Z34 Fproj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/addsub_N_with_imm.vhd
 l0
@@ -154,8 +154,8 @@ Z36 !s108 1793214163.000000
 Z37 !s90 -2008|-work|internal/ModelSimContainer/work|proj/src/RISCV_types.vhd|internal/testpy/tb.vhd|proj/src/RISCV_types.vhd|proj/src/TopLevel/mux_32t1.vhd|proj/src/TopLevel/decoder_5t32.vhd|proj/src/TopLevel/Adder.vhd|proj/src/TopLevel/ImmediateGenerator.vhd|proj/src/TopLevel/mux_types.vhd|proj/src/TopLevel/FetchModule.vhd|proj/src/TopLevel/mem.vhd|proj/src/TopLevel/mux4t1_N.vhd|proj/src/TopLevel/fulladder.vhd|proj/src/TopLevel/invg.vhd|proj/src/TopLevel/adder_N.vhd|proj/src/TopLevel/register_file.vhd|proj/src/TopLevel/andg2.vhd|proj/src/TopLevel/mux2t1_N.vhd|proj/src/TopLevel/dffg.vhd|proj/src/TopLevel/org2.vhd|proj/src/TopLevel/xorg2.vhd|proj/src/TopLevel/onescomp_N.vhd|proj/src/TopLevel/mux2t1.vhd|proj/src/TopLevel/addsub_N_with_imm.vhd|proj/src/TopLevel/RISCV_Processor_Tariq.vhd|proj/src/TopLevel/register_N.vhd|proj/src/TopLevel/ControlUnit_Tariq.vhd|proj/src/TopLevel/Formatters/LoadFormatter.vhd|proj/src/TopLevel/Formatters/StoreFormatter.vhd|proj/src/TopLevel/ALU/addsub_N_for_alu.vhd|proj/src/TopLevel/ALU/or_N.vhd|proj/src/TopLevel/ALU/and_N.vhd|proj/src/TopLevel/ALU/ALU.vhd|proj/src/TopLevel/ALU/xor_N.vhd|proj/src/TopLevel/ALU/barrelshifter_Tariq.vhd|proj/src/TopLevel/ALU/barrelShifter.vhd|proj/src/TopLevel/ryans_components/mux2t1.vhd|proj/src/TopLevel/ryans_components/tb_dffg.vhd|proj/src/TopLevel/ryans_components/mem.vhd|proj/src/TopLevel/ryans_components/mux2t1_N.vhd|proj/src/TopLevel/ryans_components/dffg.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_register_N.vhd|proj/src/TopLevel/ryans_components/RegFile/register_N.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_mux_32t1.vhd|proj/src/TopLevel/ryans_components/RegFile/decoder_5t32.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_decoder_5t32.vhd|proj/src/TopLevel/ryans_components/RegFile/register_file.vhd|proj/src/TopLevel/ryans_components/RegFile/mux_types.vhd|proj/src/TopLevel/ryans_components/RegFile/mux_32t1.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_register_file.vhd|proj/src/TopLevel/ryans_components/Extenders/extender_N.vhd|proj/src/TopLevel/ryans_components/Extenders/tb_extender_N.vhd|proj/src/TopLevel/ryans_components/Extenders/zero_appender_N.vhd|proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/addsub_N_with_imm.vhd|proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/datapath.vhd|proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/tb_datapath.vhd|proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/datapath2.vhd|proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/tb_datapath2_demo.vhd|proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/tb_datapath2.vhd|proj/src/TopLevel/ryans_components/Memory/tb_dmem.vhd|
 Z38 !s107 proj/src/TopLevel/ryans_components/Memory/tb_dmem.vhd|proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/tb_datapath2.vhd|proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/tb_datapath2_demo.vhd|proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/datapath2.vhd|proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/tb_datapath.vhd|proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/datapath.vhd|proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/addsub_N_with_imm.vhd|proj/src/TopLevel/ryans_components/Extenders/zero_appender_N.vhd|proj/src/TopLevel/ryans_components/Extenders/tb_extender_N.vhd|proj/src/TopLevel/ryans_components/Extenders/extender_N.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_register_file.vhd|proj/src/TopLevel/ryans_components/RegFile/mux_32t1.vhd|proj/src/TopLevel/ryans_components/RegFile/mux_types.vhd|proj/src/TopLevel/ryans_components/RegFile/register_file.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_decoder_5t32.vhd|proj/src/TopLevel/ryans_components/RegFile/decoder_5t32.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_mux_32t1.vhd|proj/src/TopLevel/ryans_components/RegFile/register_N.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_register_N.vhd|proj/src/TopLevel/ryans_components/dffg.vhd|proj/src/TopLevel/ryans_components/mux2t1_N.vhd|proj/src/TopLevel/ryans_components/mem.vhd|proj/src/TopLevel/ryans_components/tb_dffg.vhd|proj/src/TopLevel/ryans_components/mux2t1.vhd|proj/src/TopLevel/ALU/barrelShifter.vhd|proj/src/TopLevel/ALU/barrelshifter_Tariq.vhd|proj/src/TopLevel/ALU/xor_N.vhd|proj/src/TopLevel/ALU/ALU.vhd|proj/src/TopLevel/ALU/and_N.vhd|proj/src/TopLevel/ALU/or_N.vhd|proj/src/TopLevel/ALU/addsub_N_for_alu.vhd|proj/src/TopLevel/Formatters/StoreFormatter.vhd|proj/src/TopLevel/Formatters/LoadFormatter.vhd|proj/src/TopLevel/ControlUnit_Tariq.vhd|proj/src/TopLevel/register_N.vhd|proj/src/TopLevel/RISCV_Processor_Tariq.vhd|proj/src/TopLevel/addsub_N_with_imm.vhd|proj/src/TopLevel/mux2t1.vhd|proj/src/TopLevel/onescomp_N.vhd|proj/src/TopLevel/xorg2.vhd|proj/src/TopLevel/org2.vhd|proj/src/TopLevel/dffg.vhd|proj/src/TopLevel/mux2t1_N.vhd|proj/src/TopLevel/andg2.vhd|proj/src/TopLevel/register_file.vhd|proj/src/TopLevel/adder_N.vhd|proj/src/TopLevel/invg.vhd|proj/src/TopLevel/fulladder.vhd|proj/src/TopLevel/mux4t1_N.vhd|proj/src/TopLevel/mem.vhd|proj/src/TopLevel/FetchModule.vhd|proj/src/TopLevel/mux_types.vhd|proj/src/TopLevel/ImmediateGenerator.vhd|proj/src/TopLevel/Adder.vhd|proj/src/TopLevel/decoder_5t32.vhd|proj/src/TopLevel/mux_32t1.vhd|internal/testpy/tb.vhd|proj/src/RISCV_types.vhd|
 !i113 0
-R11
 R12
+R13
 Astructural
 R21
 Z39 DEx4 work 8 mux2t1_n 0 22 h5_GGllFWGEXl:RZd952F1
@@ -176,14 +176,14 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Ealu
-R25
+R0
 R1
 R2
 R3
-!i122 79
+!i122 84
 R4
 Z41 8proj/src/TopLevel/ALU/ALU.vhd
 Z42 Fproj/src/TopLevel/ALU/ALU.vhd
@@ -197,16 +197,16 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Astructural_alu
 R1
 R2
 R3
 Z43 DEx4 work 3 alu 0 22 RjBK@Dh_e@FcFd_XiiQdU0
-!i122 79
+!i122 84
 l95
 Z44 L34 121
 Z45 VFcWS`2[DC=I8VfGkinJB31
@@ -217,16 +217,16 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Eand_n
-R25
+R0
 R1
 R2
 R3
-!i122 79
+!i122 84
 R4
 Z47 8proj/src/TopLevel/ALU/and_N.vhd
 Z48 Fproj/src/TopLevel/ALU/and_N.vhd
@@ -240,16 +240,16 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Astructural
 R1
 R2
 R3
 Z49 DEx4 work 5 and_n 0 22 SCEm@3R[WaZ5JSKC_1QKR2
-!i122 79
+!i122 84
 l25
 Z50 L16 19
 Z51 V<GAJPIXiAH89g0aVTa7AU0
@@ -260,15 +260,15 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Eandg2
 R0
 R2
 R3
-!i122 79
+!i122 84
 R4
 Z53 8proj/src/TopLevel/BasicGates/andg2.vhd
 Z54 Fproj/src/TopLevel/BasicGates/andg2.vhd
@@ -282,15 +282,15 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Adataflow
 R2
 R3
 Z56 DEx4 work 5 andg2 0 22 zkd6DAMQeJ>Gdbz_JED5>0
-!i122 79
+!i122 84
 l32
 Z57 L31 6
 Z58 ViHL2DEfeDAgY8?F@RAnWH0
@@ -301,15 +301,15 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Ebarrelshifter
-R25
+R0
 R2
 R3
-!i122 79
+!i122 84
 R4
 Z60 8proj/src/TopLevel/ALU/barrelshifter_Tariq.vhd
 Z61 Fproj/src/TopLevel/ALU/barrelshifter_Tariq.vhd
@@ -323,15 +323,15 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Abarrelshifterarc
 R2
 R3
 Z62 DEx4 work 13 barrelshifter 0 22 S6UETjF2=]V8814gL_3DL1
-!i122 79
+!i122 84
 l47
 Z63 L19 124
 Z64 VoN4aTYl0OheF89AUi029H2
@@ -342,15 +342,15 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Econtrolunit
 R0
 R2
 R3
-!i122 79
+!i122 84
 R4
 Z66 8proj/src/TopLevel/ControlUnit/ControlUnit_Tariq.vhd
 Z67 Fproj/src/TopLevel/ControlUnit/ControlUnit_Tariq.vhd
@@ -364,15 +364,15 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Adataflow
 R2
 R3
 Z68 DEx4 work 11 controlunit 0 22 JzaiF0VUTVCB[gcJQMfOU1
-!i122 79
+!i122 84
 l76
 Z69 L24 294
 Z70 Ve0lBE;bc;nAD:=eACjF>_1
@@ -383,10 +383,10 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Abehavioral
 R2
 R3
@@ -404,17 +404,18 @@ Z73 !s108 1792605050.000000
 Z74 !s90 -2008|-work|internal/ModelSimContainer/work|proj/src/RISCV_types.vhd|internal/testpy/tb.vhd|proj/src/RISCV_types.vhd|proj/src/TopLevel/mux_32t1.vhd|proj/src/TopLevel/decoder_5t32.vhd|proj/src/TopLevel/Adder.vhd|proj/src/TopLevel/ImmediateGenerator.vhd|proj/src/TopLevel/mux_types.vhd|proj/src/TopLevel/FetchModule.vhd|proj/src/TopLevel/mem.vhd|proj/src/TopLevel/fulladder.vhd|proj/src/TopLevel/invg.vhd|proj/src/TopLevel/RISTCV_Processor.vhd|proj/src/TopLevel/adder_N.vhd|proj/src/TopLevel/register_file.vhd|proj/src/TopLevel/andg2.vhd|proj/src/TopLevel/mux2t1_N.vhd|proj/src/TopLevel/dffg.vhd|proj/src/TopLevel/org2.vhd|proj/src/TopLevel/xorg2.vhd|proj/src/TopLevel/onescomp_N.vhd|proj/src/TopLevel/mux2t1.vhd|proj/src/TopLevel/addsub_N_with_imm.vhd|proj/src/TopLevel/register_N.vhd|proj/src/TopLevel/ControlUnit.vhd|proj/src/TopLevel/ryans_components/mux2t1.vhd|proj/src/TopLevel/ryans_components/tb_dffg.vhd|proj/src/TopLevel/ryans_components/mem.vhd|proj/src/TopLevel/ryans_components/mux2t1_N.vhd|proj/src/TopLevel/ryans_components/dffg.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_register_N.vhd|proj/src/TopLevel/ryans_components/RegFile/register_N.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_mux_32t1.vhd|proj/src/TopLevel/ryans_components/RegFile/decoder_5t32.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_decoder_5t32.vhd|proj/src/TopLevel/ryans_components/RegFile/register_file.vhd|proj/src/TopLevel/ryans_components/RegFile/mux_types.vhd|proj/src/TopLevel/ryans_components/RegFile/mux_32t1.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_register_file.vhd|proj/src/TopLevel/ryans_components/Extenders/extender_N.vhd|proj/src/TopLevel/ryans_components/Extenders/tb_extender_N.vhd|proj/src/TopLevel/ryans_components/Extenders/zero_appender_N.vhd|proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/addsub_N_with_imm.vhd|proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/datapath.vhd|proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/tb_datapath.vhd|proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/datapath2.vhd|proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/tb_datapath2_demo.vhd|proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/tb_datapath2.vhd|proj/src/TopLevel/ryans_components/Memory/tb_dmem.vhd|
 Z75 !s107 proj/src/TopLevel/ryans_components/Memory/tb_dmem.vhd|proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/tb_datapath2.vhd|proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/tb_datapath2_demo.vhd|proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/datapath2.vhd|proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/tb_datapath.vhd|proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/datapath.vhd|proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/addsub_N_with_imm.vhd|proj/src/TopLevel/ryans_components/Extenders/zero_appender_N.vhd|proj/src/TopLevel/ryans_components/Extenders/tb_extender_N.vhd|proj/src/TopLevel/ryans_components/Extenders/extender_N.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_register_file.vhd|proj/src/TopLevel/ryans_components/RegFile/mux_32t1.vhd|proj/src/TopLevel/ryans_components/RegFile/mux_types.vhd|proj/src/TopLevel/ryans_components/RegFile/register_file.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_decoder_5t32.vhd|proj/src/TopLevel/ryans_components/RegFile/decoder_5t32.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_mux_32t1.vhd|proj/src/TopLevel/ryans_components/RegFile/register_N.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_register_N.vhd|proj/src/TopLevel/ryans_components/dffg.vhd|proj/src/TopLevel/ryans_components/mux2t1_N.vhd|proj/src/TopLevel/ryans_components/mem.vhd|proj/src/TopLevel/ryans_components/tb_dffg.vhd|proj/src/TopLevel/ryans_components/mux2t1.vhd|proj/src/TopLevel/ControlUnit.vhd|proj/src/TopLevel/register_N.vhd|proj/src/TopLevel/addsub_N_with_imm.vhd|proj/src/TopLevel/mux2t1.vhd|proj/src/TopLevel/onescomp_N.vhd|proj/src/TopLevel/xorg2.vhd|proj/src/TopLevel/org2.vhd|proj/src/TopLevel/dffg.vhd|proj/src/TopLevel/mux2t1_N.vhd|proj/src/TopLevel/andg2.vhd|proj/src/TopLevel/register_file.vhd|proj/src/TopLevel/adder_N.vhd|proj/src/TopLevel/RISTCV_Processor.vhd|proj/src/TopLevel/invg.vhd|proj/src/TopLevel/fulladder.vhd|proj/src/TopLevel/mem.vhd|proj/src/TopLevel/FetchModule.vhd|proj/src/TopLevel/mux_types.vhd|proj/src/TopLevel/ImmediateGenerator.vhd|proj/src/TopLevel/Adder.vhd|proj/src/TopLevel/decoder_5t32.vhd|proj/src/TopLevel/mux_32t1.vhd|internal/testpy/tb.vhd|proj/src/RISCV_types.vhd|
 !i113 0
-R11
 R12
+R13
 Fproj/src/TopLevel/ControlUnit.vhd
-R32
+R31
 8proj/src/TopLevel/ControlUnit.vhd
-Edatapath
 R32
+Edatapath
+R31
 R2
 R3
 !i122 61
-R4
+R32
 Z76 8proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/datapath.vhd
 Z77 Fproj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/datapath.vhd
 l0
@@ -429,8 +430,8 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Astructural
 R2
 R3
@@ -448,14 +449,14 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Edatapath2
-R32
+R31
 R2
 R3
 !i122 61
-R4
+R32
 Z78 8proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/datapath2.vhd
 Z79 Fproj/src/TopLevel/ryans_components/MySecondRISCVDatapath/datapath2.vhd
 l0
@@ -470,8 +471,8 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Astructural
 R2
 R3
@@ -489,13 +490,13 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Edecoder_5t32
 R0
 R2
 R3
-!i122 79
+!i122 84
 R4
 Z80 8proj/src/TopLevel/RegisterFile/decoder_5t32.vhd
 Z81 Fproj/src/TopLevel/RegisterFile/decoder_5t32.vhd
@@ -509,15 +510,15 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Adataflow
 R2
 R3
 Z82 DEx4 work 12 decoder_5t32 0 22 ?@_1Lo[^8aRSW2bLHA0O^3
-!i122 79
+!i122 84
 l23
 Z83 L22 38
 Z84 V:_71g2?ITLGH1M^AbjkoR3
@@ -528,15 +529,15 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Edffg
 R0
 R2
 R3
-!i122 79
+!i122 84
 R4
 Z86 8proj/src/TopLevel/BasicGates/dffg.vhd
 Z87 Fproj/src/TopLevel/BasicGates/dffg.vhd
@@ -550,15 +551,15 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Amixed
 R2
 R3
 Z88 DEx4 work 4 dffg 0 22 >PZ[eHl^ZDc^T627=nThL3
-!i122 79
+!i122 84
 l37
 Z89 L33 29
 Z90 VKI^@FPEc]eSB[32H4XI822
@@ -569,15 +570,15 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Eextender_n
 R0
 R2
 R3
-!i122 79
+!i122 84
 R4
 Z92 8proj/src/extender_N.vhd
 Z93 Fproj/src/extender_N.vhd
@@ -591,15 +592,15 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Adataflow
 R2
 R3
 Z94 DEx4 work 10 extender_n 0 22 Po2nO^WIJDAI13@MicJ4:3
-!i122 79
+!i122 84
 l27
 Z95 L26 9
 Z96 VRDd7bRJ1MY16QIIHdI1?Y3
@@ -610,19 +611,19 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Efetchmodule
-Z98 w1794448711
+R0
 R3
 R2
 R1
-!i122 79
+!i122 84
 R4
-Z99 8proj/src/TopLevel/Fetch/FetchModule_Part2.vhd
-Z100 Fproj/src/TopLevel/Fetch/FetchModule_Part2.vhd
+Z98 8proj/src/TopLevel/Fetch/FetchModule_Part2.vhd
+Z99 Fproj/src/TopLevel/Fetch/FetchModule_Part2.vhd
 l0
 L7 1
 Ve;:9hi]GF=h^IAIHg7b<Q3
@@ -633,38 +634,38 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Astructural
 R3
 R2
 R1
-DEx4 work 11 fetchmodule 0 22 e;:9hi]GF=h^IAIHg7b<Q3
-!i122 79
+Z100 DEx4 work 11 fetchmodule 0 22 e;:9hi]GF=h^IAIHg7b<Q3
+!i122 84
 l64
-L29 119
-VYUQ>lXoLT9DE`T95;g;O62
-!s100 :UB598BlzKf;SClM]<L4Q1
+Z101 L29 119
+Z102 VYUQ>lXoLT9DE`T95;g;O62
+Z103 !s100 :UB598BlzKf;SClM]<L4Q1
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Efulladder
 R0
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z101 8proj/src/TopLevel/ALU/fulladder.vhd
-Z102 Fproj/src/TopLevel/ALU/fulladder.vhd
+Z104 8proj/src/TopLevel/ALU/fulladder.vhd
+Z105 Fproj/src/TopLevel/ALU/fulladder.vhd
 l0
 R20
 V@0h9fKW_ZB4172mgNg61=2
@@ -675,37 +676,37 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Astructural
 R2
 R3
-Z103 DEx4 work 9 fulladder 0 22 @0h9fKW_ZB4172mgNg61=2
-!i122 79
+Z106 DEx4 work 9 fulladder 0 22 @0h9fKW_ZB4172mgNg61=2
+!i122 84
 l45
-Z104 L26 45
-Z105 VaF303[G=LF>eJk]D1Tz:j3
-Z106 !s100 M_T>]Ok[zFamU^:RG;TK13
+Z107 L26 45
+Z108 VaF303[G=LF>eJk]D1Tz:j3
+Z109 !s100 M_T>]Ok[zFamU^:RG;TK13
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Eimmediategenerator
 R0
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z107 8proj/src/TopLevel/ImmediateGenerator/ImmediateGenerator.vhd
-Z108 Fproj/src/TopLevel/ImmediateGenerator/ImmediateGenerator.vhd
+Z110 8proj/src/TopLevel/ImmediateGenerator/ImmediateGenerator.vhd
+Z111 Fproj/src/TopLevel/ImmediateGenerator/ImmediateGenerator.vhd
 l0
 L5 1
 VDM1?JfbhW?KLiWPIln=RA3
@@ -716,37 +717,37 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Abehavioral
 R2
 R3
-Z109 DEx4 work 18 immediategenerator 0 22 DM1?JfbhW?KLiWPIln=RA3
-!i122 79
+Z112 DEx4 work 18 immediategenerator 0 22 DM1?JfbhW?KLiWPIln=RA3
+!i122 84
 l14
-Z110 L13 54
-Z111 Vz^=[g8NGaVf2jgBaeTCzK1
-Z112 !s100 LA2kK]b6nem[3RZY]LG;z3
+Z113 L13 54
+Z114 Vz^=[g8NGaVf2jgBaeTCzK1
+Z115 !s100 LA2kK]b6nem[3RZY]LG;z3
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Einvg
 R0
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z113 8proj/src/TopLevel/BasicGates/invg.vhd
-Z114 Fproj/src/TopLevel/BasicGates/invg.vhd
+Z116 8proj/src/TopLevel/BasicGates/invg.vhd
+Z117 Fproj/src/TopLevel/BasicGates/invg.vhd
 l0
 R55
 VEIV8[cYGC3d^KTkcGjzd81
@@ -757,37 +758,37 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Adataflow
 R2
 R3
-Z115 DEx4 work 4 invg 0 22 EIV8[cYGC3d^KTkcGjzd81
-!i122 79
+Z118 DEx4 work 4 invg 0 22 EIV8[cYGC3d^KTkcGjzd81
+!i122 84
 l31
-Z116 L30 6
-Z117 VgCOFGMYmXN`?<=SMTD_mC1
-Z118 !s100 bk7I76o8e1LURdoZEQb8H0
+Z119 L30 6
+Z120 VgCOFGMYmXN`?<=SMTD_mC1
+Z121 !s100 bk7I76o8e1LURdoZEQb8H0
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Eloadformatter
-Z119 w1793212342
+R0
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z120 8proj/src/TopLevel/Formatters/LoadFormatter.vhd
-Z121 Fproj/src/TopLevel/Formatters/LoadFormatter.vhd
+Z122 8proj/src/TopLevel/Formatters/LoadFormatter.vhd
+Z123 Fproj/src/TopLevel/Formatters/LoadFormatter.vhd
 l0
 L4 1
 VP;>NHb;gHLSQ^G4ToRURz3
@@ -798,38 +799,38 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Astructural
 R2
 R3
-Z122 DEx4 work 13 loadformatter 0 22 P;>NHb;gHLSQ^G4ToRURz3
-!i122 79
+Z124 DEx4 work 13 loadformatter 0 22 P;>NHb;gHLSQ^G4ToRURz3
+!i122 84
 l53
-Z123 L14 92
-Z124 V4GgT0GgI7:^R?1Md0B;7L1
-Z125 !s100 QhU@B9VEnC58TA3HK]7zA3
+Z125 L14 92
+Z126 V4GgT0GgI7:^R?1Md0B;7L1
+Z127 !s100 QhU@B9VEnC58TA3HK]7zA3
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Emem
 R0
 R1
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z126 8proj/src/TopLevel/BasicGates/mem.vhd
-Z127 Fproj/src/TopLevel/BasicGates/mem.vhd
+Z128 8proj/src/TopLevel/BasicGates/mem.vhd
+Z129 Fproj/src/TopLevel/BasicGates/mem.vhd
 l0
 L8 1
 VIz7bPZZcUn3oc0S2U?d2`2
@@ -840,39 +841,39 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Artl
 R1
 R2
 R3
-Z128 DEx4 work 3 mem 0 22 Iz7bPZZcUn3oc0S2U?d2`2
-!i122 79
+Z130 DEx4 work 3 mem 0 22 Iz7bPZZcUn3oc0S2U?d2`2
+!i122 84
 l40
-Z129 L29 39
-Z130 VLZ:OA`lSVZC447Bo@0Yoi2
-Z131 !s100 M8@fCBfhYoIU@PkXS=DFb3
+Z131 L29 39
+Z132 VLZ:OA`lSVZC447Bo@0Yoi2
+Z133 !s100 M8@fCBfhYoIU@PkXS=DFb3
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Emux2t1
 R0
 R1
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z132 8proj/src/TopLevel/Muxes/mux2t1.vhd
-Z133 Fproj/src/TopLevel/Muxes/mux2t1.vhd
+Z134 8proj/src/TopLevel/Muxes/mux2t1.vhd
+Z135 Fproj/src/TopLevel/Muxes/mux2t1.vhd
 l0
 L5 1
 Vco5A1jK4ZzL8_5mU6B>MG1
@@ -883,38 +884,38 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Astructure
 R1
 R2
 R3
-Z134 DEx4 work 6 mux2t1 0 22 co5A1jK4ZzL8_5mU6B>MG1
-!i122 79
+Z136 DEx4 work 6 mux2t1 0 22 co5A1jK4ZzL8_5mU6B>MG1
+!i122 84
 l39
-Z135 L14 44
-Z136 V5le4@e[k;@l_82d2d=kmV0
-Z137 !s100 <1GI?T@4^0WQLH;768VZ43
+Z137 L14 44
+Z138 V5le4@e[k;@l_82d2d=kmV0
+Z139 !s100 <1GI?T@4^0WQLH;768VZ43
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Emux2t1_n
 R0
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z138 8proj/src/TopLevel/Muxes/mux2t1_N.vhd
-Z139 Fproj/src/TopLevel/Muxes/mux2t1_N.vhd
+Z140 8proj/src/TopLevel/Muxes/mux2t1_N.vhd
+Z141 Fproj/src/TopLevel/Muxes/mux2t1_N.vhd
 l0
 L21 1
 Vh5_GGllFWGEXl:RZd952F1
@@ -925,37 +926,37 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Astructural
 R2
 R3
 R39
-!i122 79
+!i122 84
 l39
-Z140 L30 21
-Z141 V2`>C7`1f_SoAD^kCeEQ@Y0
-Z142 !s100 C[H9ST2aIzLmhQj_c;20B0
+Z142 L30 21
+Z143 V2`>C7`1f_SoAD^kCeEQ@Y0
+Z144 !s100 C[H9ST2aIzLmhQj_c;20B0
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Emux4t1_n
 R0
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z143 8proj/src/TopLevel/Muxes/mux4t1_N.vhd
-Z144 Fproj/src/TopLevel/Muxes/mux4t1_N.vhd
+Z145 8proj/src/TopLevel/Muxes/mux4t1_N.vhd
+Z146 Fproj/src/TopLevel/Muxes/mux4t1_N.vhd
 l0
 L4 1
 VN^SNQ]:i7UZPjob6S:5G]1
@@ -966,39 +967,39 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Astructural
 R2
 R3
-Z145 DEx4 work 8 mux4t1_n 0 22 N^SNQ]:i7UZPjob6S:5G]1
-!i122 79
+Z147 DEx4 work 8 mux4t1_n 0 22 N^SNQ]:i7UZPjob6S:5G]1
+!i122 84
 l30
-Z146 L16 44
-Z147 VQEobkHU0]nR41g=IH^Z5B3
-Z148 !s100 <mzgG0AG4XND[OG9c?Yma1
+Z148 L16 44
+Z149 VQEobkHU0]nR41g=IH^Z5B3
+Z150 !s100 <mzgG0AG4XND[OG9c?Yma1
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Emux_32t1
 R0
-Z149 DPx4 work 9 mux_types 0 22 >UUd<nlbFolfMU`dDT]j:1
+Z151 DPx4 work 9 mux_types 0 22 >UUd<nlbFolfMU`dDT]j:1
 R1
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z150 8proj/src/TopLevel/Muxes/mux_32t1.vhd
-Z151 Fproj/src/TopLevel/Muxes/mux_32t1.vhd
+Z152 8proj/src/TopLevel/Muxes/mux_32t1.vhd
+Z153 Fproj/src/TopLevel/Muxes/mux_32t1.vhd
 l0
 R55
 VY]QUf2SXFfKVJbo@jLCLf3
@@ -1009,39 +1010,39 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Adataflow
-R149
+R151
 R1
 R2
 R3
-Z152 DEx4 work 8 mux_32t1 0 22 Y]QUf2SXFfKVJbo@jLCLf3
-!i122 79
+Z154 DEx4 work 8 mux_32t1 0 22 Y]QUf2SXFfKVJbo@jLCLf3
+!i122 84
 l30
-Z153 L29 4
-Z154 VeBZ^Ql4a9z38f0TBA3ZHC2
-Z155 !s100 mgWf]ZPc:VllW`7h6fzWd3
+Z155 L29 4
+Z156 VeBZ^Ql4a9z38f0TBA3ZHC2
+Z157 !s100 mgWf]ZPc:VllW`7h6fzWd3
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Pmux_types
 R2
 R3
-!i122 79
+!i122 84
 R0
 R4
-Z156 8proj/src/RISCV_types.vhd
-Z157 Fproj/src/RISCV_types.vhd
+Z158 8proj/src/RISCV_types.vhd
+Z159 Fproj/src/RISCV_types.vhd
 l0
 L15 16
 V>UUd<nlbFolfMU`dDT]j:1
@@ -1052,18 +1053,18 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Eonescomp_n
 R0
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z158 8proj/src/TopLevel/ALU/onescomp_N.vhd
-Z159 Fproj/src/TopLevel/ALU/onescomp_N.vhd
+Z160 8proj/src/TopLevel/ALU/onescomp_N.vhd
+Z161 Fproj/src/TopLevel/ALU/onescomp_N.vhd
 l0
 R20
 VgW6>9jGD1iCZSN=e4o6eA3
@@ -1074,38 +1075,38 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Astructural
 R2
 R3
 R40
-!i122 79
+!i122 84
 l32
-Z160 L25 17
-Z161 VX``z:XmJPjHAY>Fbh[[^k0
-Z162 !s100 ;3SQIABO3Ri?Gn[D3E>OQ0
+Z162 L25 17
+Z163 VX``z:XmJPjHAY>Fbh[[^k0
+Z164 !s100 ;3SQIABO3Ri?Gn[D3E>OQ0
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Eor_n
-R25
+R0
 R1
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z163 8proj/src/TopLevel/ALU/or_N.vhd
-Z164 Fproj/src/TopLevel/ALU/or_N.vhd
+Z165 8proj/src/TopLevel/ALU/or_N.vhd
+Z166 Fproj/src/TopLevel/ALU/or_N.vhd
 l0
 L5 1
 V[LaOi1d53cjkQm;mOYj1L0
@@ -1116,38 +1117,38 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Astructural
 R1
 R2
 R3
-Z165 DEx4 work 4 or_n 0 22 [LaOi1d53cjkQm;mOYj1L0
-!i122 79
+Z167 DEx4 work 4 or_n 0 22 [LaOi1d53cjkQm;mOYj1L0
+!i122 84
 l25
 R50
-Z166 VegBDPASQz=GaF5mdTgib72
-Z167 !s100 ;R<CRih[>;z56Me[SG`hQ2
+Z168 VegBDPASQz=GaF5mdTgib72
+Z169 !s100 ;R<CRih[>;z56Me[SG`hQ2
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Eorg2
 R0
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z168 8proj/src/TopLevel/BasicGates/org2.vhd
-Z169 Fproj/src/TopLevel/BasicGates/org2.vhd
+Z170 8proj/src/TopLevel/BasicGates/org2.vhd
+Z171 Fproj/src/TopLevel/BasicGates/org2.vhd
 l0
 R55
 V?NH`3h?82EVlQHGfZGfFO0
@@ -1158,38 +1159,38 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Adataflow
 R2
 R3
-Z170 DEx4 work 4 org2 0 22 ?NH`3h?82EVlQHGfZGfFO0
-!i122 79
+Z172 DEx4 work 4 org2 0 22 ?NH`3h?82EVlQHGfZGfFO0
+!i122 84
 l32
 R57
-Z171 V<Wo>dNlmZ7b3Bf:M>4HRk1
-Z172 !s100 h5_AzR3TdRA0a_K=dQ>mI2
+Z173 V<Wo>dNlmZ7b3Bf:M>4HRk1
+Z174 !s100 h5_AzR3TdRA0a_K=dQ>mI2
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Eregister_file
 R0
-R149
+R151
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z173 8proj/src/TopLevel/RegisterFile/register_file.vhd
-Z174 Fproj/src/TopLevel/RegisterFile/register_file.vhd
+Z175 8proj/src/TopLevel/RegisterFile/register_file.vhd
+Z176 Fproj/src/TopLevel/RegisterFile/register_file.vhd
 l0
 L6 1
 V8R;94Kl;1cY@PSzj<:Vk22
@@ -1200,38 +1201,38 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Amixed
-R149
+R151
 R2
 R3
-Z175 DEx4 work 13 register_file 0 22 8R;94Kl;1cY@PSzj<:Vk22
-!i122 79
+Z177 DEx4 work 13 register_file 0 22 8R;94Kl;1cY@PSzj<:Vk22
+!i122 84
 l42
-Z176 L17 54
-Z177 Vm7R7cN79G:5lid4lcW8OR3
-Z178 !s100 STLL8JKYTfKEab=5J:O]92
+Z178 L17 54
+Z179 Vm7R7cN79G:5lid4lcW8OR3
+Z180 !s100 STLL8JKYTfKEab=5J:O]92
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Eregister_n
 R0
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z179 8proj/src/TopLevel/RegisterFile/register_N.vhd
-Z180 Fproj/src/TopLevel/RegisterFile/register_N.vhd
+Z181 8proj/src/TopLevel/RegisterFile/register_N.vhd
+Z182 Fproj/src/TopLevel/RegisterFile/register_N.vhd
 l0
 L6 1
 V=:e`kOjnNd]i4X<0HkQWP3
@@ -1242,41 +1243,41 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Adataflow
 R2
 R3
-Z181 DEx4 work 10 register_n 0 22 =:e`kOjnNd]i4X<0HkQWP3
-!i122 79
+Z183 DEx4 work 10 register_n 0 22 =:e`kOjnNd]i4X<0HkQWP3
+!i122 84
 l22
-Z182 L13 19
-Z183 VAzzT:7bfIM?LfJcFTBI0:0
-Z184 !s100 8D1?HgPY=7bh3f8LEB>@k3
+Z184 L13 19
+Z185 VAzzT:7bfIM?LfJcFTBI0:0
+Z186 !s100 8D1?HgPY=7bh3f8LEB>@k3
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Eriscv_processor
-Z185 w1794449297
-Z186 DPx4 work 11 riscv_types 0 22 1WlzRb4JXKzV=iBE=gaYI0
+R0
+Z187 DPx4 work 11 riscv_types 0 22 1WlzRb4JXKzV=iBE=gaYI0
 R1
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z187 8proj/src/TopLevel/RISCV_Processor_part2.vhd
-Z188 Fproj/src/TopLevel/RISCV_Processor_part2.vhd
+Z188 8proj/src/TopLevel/RISCV_Processor_part2.vhd
+Z189 Fproj/src/TopLevel/RISCV_Processor_part2.vhd
 l0
-Z189 L25 1
+Z190 L25 1
 V?o4U28[UPA>eBMT5iQiD41
 !s100 zemK59T_g;4Th^9Hi:Bbh1
 R7
@@ -1285,31 +1286,31 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Astructuretoplevel
-R186
+R187
 R1
 R2
 R3
-Z190 DEx4 work 15 riscv_processor 0 22 ?o4U28[UPA>eBMT5iQiD41
-!i122 79
-l289
-Z191 L37 556
-Z192 VCA4iISLh9K1zPWEXA[k=>3
-Z193 !s100 ]YJ<1mlM:AG6W^Jzk4H<71
+Z191 DEx4 work 15 riscv_processor 0 22 ?o4U28[UPA>eBMT5iQiD41
+!i122 84
+l294
+Z192 L37 564
+Z193 VVXR]?W>XOjab:m<iLR^Af1
+Z194 !s100 mVA6>hY_:5XcM:ha]?:i81
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Astructure
 DPx4 work 11 riscv_types 0 22 A=BEg4@>2FdgH0U?R2goR1
 R2
@@ -1328,17 +1329,18 @@ R73
 R74
 R75
 !i113 0
-R11
 R12
+R13
 Fproj/src/TopLevel/RISTCV_Processor.vhd
 w1792601509
 8proj/src/TopLevel/RISTCV_Processor.vhd
+R32
 Priscv_types
-!i122 79
+!i122 84
 R0
 R4
-R156
-R157
+R158
+R159
 l0
 L32 4
 V1WlzRb4JXKzV=iBE=gaYI0
@@ -1349,35 +1351,35 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Bbody
-R186
-!i122 79
+R187
+!i122 84
 l0
-Z194 L37 3
-Z195 V_LTQhjZ9@nl3:5E6iFfPi1
-Z196 !s100 DhVA9Re5U=3A;f0YJfMjR0
+Z195 L37 3
+Z196 V_LTQhjZ9@nl3:5E6iFfPi1
+Z197 !s100 DhVA9Re5U=3A;f0YJfMjR0
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Estoreformatter
-R119
+R0
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z197 8proj/src/TopLevel/Formatters/StoreFormatter.vhd
-Z198 Fproj/src/TopLevel/Formatters/StoreFormatter.vhd
+Z198 8proj/src/TopLevel/Formatters/StoreFormatter.vhd
+Z199 Fproj/src/TopLevel/Formatters/StoreFormatter.vhd
 l0
 L4 1
 VP2@G_ENJY;^D6gk;`Bigg0
@@ -1388,41 +1390,41 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Astructural
 R2
 R3
-Z199 DEx4 work 14 storeformatter 0 22 P2@G_ENJY;^D6gk;`Bigg0
-!i122 79
+Z200 DEx4 work 14 storeformatter 0 22 P2@G_ENJY;^D6gk;`Bigg0
+!i122 84
 l46
-Z200 L14 110
-Z201 VH>9O_R9^g<mjLgXX4eU]K0
-Z202 !s100 :5h_XA7YnGN2?mJd[ok`j3
+Z201 L14 110
+Z202 VH>9O_R9^g<mjLgXX4eU]K0
+Z203 !s100 :5h_XA7YnGN2?mJd[ok`j3
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Etb
-Z203 w1792087134
-Z204 DPx3 std 3 env 0 22 mJj^M]e`oP>;WoZ=b<O3C0
-Z205 DPx4 ieee 16 std_logic_textio 0 22 i<^3g?=>FM?3b:<^1:oD>2
+Z204 w1796087472
+Z205 DPx3 std 3 env 0 22 mJj^M]e`oP>;WoZ=b<O3C0
+Z206 DPx4 ieee 16 std_logic_textio 0 22 i<^3g?=>FM?3b:<^1:oD>2
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z206 8internal/testpy/tb.vhd
-Z207 Finternal/testpy/tb.vhd
+Z207 8internal/testpy/tb.vhd
+Z208 Finternal/testpy/tb.vhd
 l0
-R189
+R190
 V^K6i@Uzj]Zi8HU2<kW0X<0
 !s100 gcgGK1f^5ARE01fd@N_Ff0
 R7
@@ -1431,38 +1433,38 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Amixed
-R204
 R205
+R206
 R2
 R3
-Z208 DEx4 work 2 tb 0 22 ^K6i@Uzj]Zi8HU2<kW0X<0
-!i122 79
+Z209 DEx4 work 2 tb 0 22 ^K6i@Uzj]Zi8HU2<kW0X<0
+!i122 84
 l57
-Z209 L32 131
-Z210 VYIdS6:zB7m_H4X5oYI<jg2
-Z211 !s100 0FP[i0E3IYQQ@K99cJ4UP0
+Z210 L32 131
+Z211 VYIdS6:zB7m_H4X5oYI<jg2
+Z212 !s100 0FP[i0E3IYQQ@K99cJ4UP0
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Etb_barrelshifter
-R25
+w1793161545
 R1
 R2
 R3
 !i122 43
-R4
+R32
 8proj/src/TopLevel/ALU/tb_barrelshifter.vhd
 Fproj/src/TopLevel/ALU/tb_barrelshifter.vhd
 l0
@@ -1477,18 +1479,18 @@ R7
 !s90 -2008|-work|internal/ModelSimContainer/work|proj/src/RISCV_types.vhd|internal/testpy/tb.vhd|proj/src/RISCV_types.vhd|proj/src/TopLevel/mux_32t1.vhd|proj/src/TopLevel/decoder_5t32.vhd|proj/src/TopLevel/Adder.vhd|proj/src/TopLevel/ImmediateGenerator.vhd|proj/src/TopLevel/mux_types.vhd|proj/src/TopLevel/FetchModule.vhd|proj/src/TopLevel/mem.vhd|proj/src/TopLevel/mux4t1_N.vhd|proj/src/TopLevel/fulladder.vhd|proj/src/TopLevel/invg.vhd|proj/src/TopLevel/adder_N.vhd|proj/src/TopLevel/register_file.vhd|proj/src/TopLevel/andg2.vhd|proj/src/TopLevel/mux2t1_N.vhd|proj/src/TopLevel/dffg.vhd|proj/src/TopLevel/org2.vhd|proj/src/TopLevel/xorg2.vhd|proj/src/TopLevel/onescomp_N.vhd|proj/src/TopLevel/mux2t1.vhd|proj/src/TopLevel/addsub_N_with_imm.vhd|proj/src/TopLevel/RISCV_Processor_Tariq.vhd|proj/src/TopLevel/register_N.vhd|proj/src/TopLevel/ControlUnit_Tariq.vhd|proj/src/TopLevel/ALU/addsub_N_for_alu.vhd|proj/src/TopLevel/ALU/or_N.vhd|proj/src/TopLevel/ALU/and_N.vhd|proj/src/TopLevel/ALU/tb_barrelshifter.vhd|proj/src/TopLevel/ALU/ALU.vhd|proj/src/TopLevel/ALU/xor_N.vhd|proj/src/TopLevel/ALU/barrelshifter_Tariq.vhd|proj/src/TopLevel/ALU/barrelShifter.vhd|proj/src/TopLevel/ryans_components/mux2t1.vhd|proj/src/TopLevel/ryans_components/tb_dffg.vhd|proj/src/TopLevel/ryans_components/mem.vhd|proj/src/TopLevel/ryans_components/mux2t1_N.vhd|proj/src/TopLevel/ryans_components/dffg.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_register_N.vhd|proj/src/TopLevel/ryans_components/RegFile/register_N.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_mux_32t1.vhd|proj/src/TopLevel/ryans_components/RegFile/decoder_5t32.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_decoder_5t32.vhd|proj/src/TopLevel/ryans_components/RegFile/register_file.vhd|proj/src/TopLevel/ryans_components/RegFile/mux_types.vhd|proj/src/TopLevel/ryans_components/RegFile/mux_32t1.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_register_file.vhd|proj/src/TopLevel/ryans_components/Extenders/extender_N.vhd|proj/src/TopLevel/ryans_components/Extenders/tb_extender_N.vhd|proj/src/TopLevel/ryans_components/Extenders/zero_appender_N.vhd|proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/addsub_N_with_imm.vhd|proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/datapath.vhd|proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/tb_datapath.vhd|proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/datapath2.vhd|proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/tb_datapath2_demo.vhd|proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/tb_datapath2.vhd|proj/src/TopLevel/ryans_components/Memory/tb_dmem.vhd|
 !s107 proj/src/TopLevel/ryans_components/Memory/tb_dmem.vhd|proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/tb_datapath2.vhd|proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/tb_datapath2_demo.vhd|proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/datapath2.vhd|proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/tb_datapath.vhd|proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/datapath.vhd|proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/addsub_N_with_imm.vhd|proj/src/TopLevel/ryans_components/Extenders/zero_appender_N.vhd|proj/src/TopLevel/ryans_components/Extenders/tb_extender_N.vhd|proj/src/TopLevel/ryans_components/Extenders/extender_N.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_register_file.vhd|proj/src/TopLevel/ryans_components/RegFile/mux_32t1.vhd|proj/src/TopLevel/ryans_components/RegFile/mux_types.vhd|proj/src/TopLevel/ryans_components/RegFile/register_file.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_decoder_5t32.vhd|proj/src/TopLevel/ryans_components/RegFile/decoder_5t32.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_mux_32t1.vhd|proj/src/TopLevel/ryans_components/RegFile/register_N.vhd|proj/src/TopLevel/ryans_components/RegFile/tb_register_N.vhd|proj/src/TopLevel/ryans_components/dffg.vhd|proj/src/TopLevel/ryans_components/mux2t1_N.vhd|proj/src/TopLevel/ryans_components/mem.vhd|proj/src/TopLevel/ryans_components/tb_dffg.vhd|proj/src/TopLevel/ryans_components/mux2t1.vhd|proj/src/TopLevel/ALU/barrelShifter.vhd|proj/src/TopLevel/ALU/barrelshifter_Tariq.vhd|proj/src/TopLevel/ALU/xor_N.vhd|proj/src/TopLevel/ALU/ALU.vhd|proj/src/TopLevel/ALU/tb_barrelshifter.vhd|proj/src/TopLevel/ALU/and_N.vhd|proj/src/TopLevel/ALU/or_N.vhd|proj/src/TopLevel/ALU/addsub_N_for_alu.vhd|proj/src/TopLevel/ControlUnit_Tariq.vhd|proj/src/TopLevel/register_N.vhd|proj/src/TopLevel/RISCV_Processor_Tariq.vhd|proj/src/TopLevel/addsub_N_with_imm.vhd|proj/src/TopLevel/mux2t1.vhd|proj/src/TopLevel/onescomp_N.vhd|proj/src/TopLevel/xorg2.vhd|proj/src/TopLevel/org2.vhd|proj/src/TopLevel/dffg.vhd|proj/src/TopLevel/mux2t1_N.vhd|proj/src/TopLevel/andg2.vhd|proj/src/TopLevel/register_file.vhd|proj/src/TopLevel/adder_N.vhd|proj/src/TopLevel/invg.vhd|proj/src/TopLevel/fulladder.vhd|proj/src/TopLevel/mux4t1_N.vhd|proj/src/TopLevel/mem.vhd|proj/src/TopLevel/FetchModule.vhd|proj/src/TopLevel/mux_types.vhd|proj/src/TopLevel/ImmediateGenerator.vhd|proj/src/TopLevel/Adder.vhd|proj/src/TopLevel/decoder_5t32.vhd|proj/src/TopLevel/mux_32t1.vhd|internal/testpy/tb.vhd|proj/src/RISCV_types.vhd|
 !i113 0
-R11
 R12
+R13
 Etb_datapath
-R32
+R31
 R2
 R3
 !i122 61
-R4
-Z212 8proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/tb_datapath.vhd
-Z213 Fproj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/tb_datapath.vhd
+R32
+Z213 8proj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/tb_datapath.vhd
+Z214 Fproj/src/TopLevel/ryans_components/MyFirstRISCVDatapath/tb_datapath.vhd
 l0
-Z214 L14 1
+Z215 L14 1
 VSNIfQ:ZHX43RETR7S_BS92
 !s100 ^I<GLW`?n7ZdTlzP]XnAQ3
 R7
@@ -1499,8 +1501,8 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Abehavior
 R2
 R3
@@ -1518,18 +1520,18 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Etb_datapath2
-R32
+R31
 R2
 R3
 !i122 61
-R4
-Z215 8proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/tb_datapath2.vhd
-Z216 Fproj/src/TopLevel/ryans_components/MySecondRISCVDatapath/tb_datapath2.vhd
+R32
+Z216 8proj/src/TopLevel/ryans_components/MySecondRISCVDatapath/tb_datapath2.vhd
+Z217 Fproj/src/TopLevel/ryans_components/MySecondRISCVDatapath/tb_datapath2.vhd
 l0
-R214
+R215
 VC_G5@j2lPIAJ@9ljee=<11
 !s100 7SH8bCDN:cC1;l:S8AFmb3
 R7
@@ -1540,8 +1542,8 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Abehavior
 R2
 R3
@@ -1559,16 +1561,16 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Etb_decoder_5t32
-R32
+R31
 R2
 R3
 !i122 61
-R4
-Z217 8proj/src/TopLevel/ryans_components/RegFile/tb_decoder_5t32.vhd
-Z218 Fproj/src/TopLevel/ryans_components/RegFile/tb_decoder_5t32.vhd
+R32
+Z218 8proj/src/TopLevel/ryans_components/RegFile/tb_decoder_5t32.vhd
+Z219 Fproj/src/TopLevel/ryans_components/RegFile/tb_decoder_5t32.vhd
 l0
 L5 1
 VcV=2;]:OFD8Ye@lYATbL?1
@@ -1581,8 +1583,8 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Abehavior
 R2
 R3
@@ -1600,16 +1602,16 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Etb_dffg
-R32
+R31
 R2
 R3
 !i122 61
-R4
-Z219 8proj/src/TopLevel/ryans_components/tb_dffg.vhd
-Z220 Fproj/src/TopLevel/ryans_components/tb_dffg.vhd
+R32
+Z220 8proj/src/TopLevel/ryans_components/tb_dffg.vhd
+Z221 Fproj/src/TopLevel/ryans_components/tb_dffg.vhd
 l0
 R55
 V6fdDoBCFP<^`U3J`L1nK[2
@@ -1622,8 +1624,8 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Abehavior
 R2
 R3
@@ -1641,18 +1643,18 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Etb_dmem
-R32
+R31
 R2
 R3
 !i122 61
-R4
-Z221 8proj/src/TopLevel/ryans_components/Memory/tb_dmem.vhd
-Z222 Fproj/src/TopLevel/ryans_components/Memory/tb_dmem.vhd
+R32
+Z222 8proj/src/TopLevel/ryans_components/Memory/tb_dmem.vhd
+Z223 Fproj/src/TopLevel/ryans_components/Memory/tb_dmem.vhd
 l0
-R214
+R215
 Ve50[BKIcmA;GWmKlIG^7X0
 !s100 ^XVi^To^Ez^WTzAn>^hAD2
 R7
@@ -1663,8 +1665,8 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Abehavior
 R2
 R3
@@ -1682,18 +1684,18 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Etb_extender_n
-R32
+R31
 R2
 R3
 !i122 61
-R4
-Z223 8proj/src/TopLevel/ryans_components/Extenders/tb_extender_N.vhd
-Z224 Fproj/src/TopLevel/ryans_components/Extenders/tb_extender_N.vhd
+R32
+Z224 8proj/src/TopLevel/ryans_components/Extenders/tb_extender_N.vhd
+Z225 Fproj/src/TopLevel/ryans_components/Extenders/tb_extender_N.vhd
 l0
-R214
+R215
 V]FlJfo[P<7OQ9FgOG0CYL1
 !s100 81SKNm`1D0DgVANg1nZ9f1
 R7
@@ -1704,8 +1706,8 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Abehavior
 R2
 R3
@@ -1723,17 +1725,17 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Etb_mux_32t1
-R32
-Z225 DPx4 work 9 mux_types 0 22 :Gh;4MI?6]LzdELY4Z?U<2
+R31
+Z226 DPx4 work 9 mux_types 0 22 :Gh;4MI?6]LzdELY4Z?U<2
 R2
 R3
 !i122 61
-R4
-Z226 8proj/src/TopLevel/ryans_components/RegFile/tb_mux_32t1.vhd
-Z227 Fproj/src/TopLevel/ryans_components/RegFile/tb_mux_32t1.vhd
+R32
+Z227 8proj/src/TopLevel/ryans_components/RegFile/tb_mux_32t1.vhd
+Z228 Fproj/src/TopLevel/ryans_components/RegFile/tb_mux_32t1.vhd
 l0
 L5 1
 VFlEzRjOY<8FSjJ49ON:iY0
@@ -1746,10 +1748,10 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Abehavior
-R225
+R226
 R2
 R3
 DEx4 work 11 tb_mux_32t1 0 22 FlEzRjOY<8FSjJ49ON:iY0
@@ -1766,18 +1768,18 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Etb_register_file
-R32
+R31
 R2
 R3
 !i122 61
-R4
-Z228 8proj/src/TopLevel/ryans_components/RegFile/tb_register_file.vhd
-Z229 Fproj/src/TopLevel/ryans_components/RegFile/tb_register_file.vhd
+R32
+Z229 8proj/src/TopLevel/ryans_components/RegFile/tb_register_file.vhd
+Z230 Fproj/src/TopLevel/ryans_components/RegFile/tb_register_file.vhd
 l0
-R214
+R215
 VWmmX6oXT;cDdFzai?RKJ43
 !s100 co>o:PWej3:o6]=_8<2oN2
 R7
@@ -1788,8 +1790,8 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Abehavior
 R2
 R3
@@ -1807,16 +1809,16 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Etb_register_n
-R32
+R31
 R2
 R3
 !i122 61
-R4
-Z230 8proj/src/TopLevel/ryans_components/RegFile/tb_register_N.vhd
-Z231 Fproj/src/TopLevel/ryans_components/RegFile/tb_register_N.vhd
+R32
+Z231 8proj/src/TopLevel/ryans_components/RegFile/tb_register_N.vhd
+Z232 Fproj/src/TopLevel/ryans_components/RegFile/tb_register_N.vhd
 l0
 R55
 VMcI9U7bo=8MLCZ0kCbK^c1
@@ -1829,8 +1831,8 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Abehavior
 R2
 R3
@@ -1848,17 +1850,17 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Exor_n
-R25
+R0
 R1
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z232 8proj/src/TopLevel/ALU/xor_N.vhd
-Z233 Fproj/src/TopLevel/ALU/xor_N.vhd
+Z233 8proj/src/TopLevel/ALU/xor_N.vhd
+Z234 Fproj/src/TopLevel/ALU/xor_N.vhd
 l0
 L5 1
 VSgnAY[;M@TSgM=CMc4c7>2
@@ -1869,38 +1871,38 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Astructural
 R1
 R2
 R3
-Z234 DEx4 work 5 xor_n 0 22 SgnAY[;M@TSgM=CMc4c7>2
-!i122 79
+Z235 DEx4 work 5 xor_n 0 22 SgnAY[;M@TSgM=CMc4c7>2
+!i122 84
 l25
 R50
-Z235 ViU4zTGAj6`A8AhC_EYP:=0
-Z236 !s100 6LEKSX4m8AZXL3Sa]K_=B2
+Z236 ViU4zTGAj6`A8AhC_EYP:=0
+Z237 !s100 6LEKSX4m8AZXL3Sa]K_=B2
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Exorg2
 R0
 R2
 R3
-!i122 79
+!i122 84
 R4
-Z237 8proj/src/TopLevel/BasicGates/xorg2.vhd
-Z238 Fproj/src/TopLevel/BasicGates/xorg2.vhd
+Z238 8proj/src/TopLevel/BasicGates/xorg2.vhd
+Z239 Fproj/src/TopLevel/BasicGates/xorg2.vhd
 l0
 R55
 V5Q>VWC4f7j5KH:`2lLMTR0
@@ -1911,37 +1913,37 @@ R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Adataflow
 R2
 R3
-Z239 DEx4 work 5 xorg2 0 22 5Q>VWC4f7j5KH:`2lLMTR0
-!i122 79
+Z240 DEx4 work 5 xorg2 0 22 5Q>VWC4f7j5KH:`2lLMTR0
+!i122 84
 l32
 R57
-Z240 VfMT1QQS6a=jd=[j:an4<c2
-Z241 !s100 Z6[FAPS4fBLB`F?OO<AY72
+Z241 VfMT1QQS6a=jd=[j:an4<c2
+Z242 !s100 Z6[FAPS4fBLB`F?OO<AY72
 R7
 33
 R8
 !i10b 1
 R9
 R10
-R17
-!i113 0
 R11
+!i113 0
 R12
+R13
 Ezero_appender_n
-R32
+R31
 R2
 R3
 !i122 61
-R4
-Z242 8proj/src/TopLevel/ryans_components/Extenders/zero_appender_N.vhd
-Z243 Fproj/src/TopLevel/ryans_components/Extenders/zero_appender_N.vhd
+R32
+Z243 8proj/src/TopLevel/ryans_components/Extenders/zero_appender_N.vhd
+Z244 Fproj/src/TopLevel/ryans_components/Extenders/zero_appender_N.vhd
 l0
 R20
 VMPXMDIndglkPTeS16c[7m0
@@ -1954,8 +1956,8 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13
 Adataflow
 R2
 R3
@@ -1973,5 +1975,5 @@ R36
 R37
 R38
 !i113 0
-R11
 R12
+R13

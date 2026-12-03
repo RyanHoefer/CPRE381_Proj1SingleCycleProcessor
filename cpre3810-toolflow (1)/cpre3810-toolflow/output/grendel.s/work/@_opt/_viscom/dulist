@@ -36,5 +36,5 @@
 1 8 mux2t1_n 10 structural 128 /home/rhoefer/cpre3810/CPRE381_Proj1SingleCycleProcessor/cpre3810-toolflow (1)/cpre3810-toolflow/containers/sim_container_0/work 4 65 0 0 61 0
 1 8 mux4t1_n 10 structural 128 /home/rhoefer/cpre3810/CPRE381_Proj1SingleCycleProcessor/cpre3810-toolflow (1)/cpre3810-toolflow/containers/sim_container_0/work 3 65 0 0 148 0
 1 14 storeformatter 10 structural 128 /home/rhoefer/cpre3810/CPRE381_Proj1SingleCycleProcessor/cpre3810-toolflow (1)/cpre3810-toolflow/containers/sim_container_0/work 1 65 0 0 298 0
-1 15 riscv_processor 17 structuretoplevel 128 /home/rhoefer/cpre3810/CPRE381_Proj1SingleCycleProcessor/cpre3810-toolflow (1)/cpre3810-toolflow/containers/sim_container_0/work 1 65 1024 0 1063 0
+1 15 riscv_processor 17 structuretoplevel 128 /home/rhoefer/cpre3810/CPRE381_Proj1SingleCycleProcessor/cpre3810-toolflow (1)/cpre3810-toolflow/containers/sim_container_0/work 1 65 1024 0 1070 0
 1 2 tb 5 mixed 128 /home/rhoefer/cpre3810/CPRE381_Proj1SingleCycleProcessor/cpre3810-toolflow (1)/cpre3810-toolflow/containers/sim_container_0/work 1 65 0 0 421 0
