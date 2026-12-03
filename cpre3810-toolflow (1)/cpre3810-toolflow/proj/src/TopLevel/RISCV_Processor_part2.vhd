@@ -534,7 +534,7 @@ begin
       i_stall            => '0',
       i_flush            => '0',
       i_alu_result       => aluResult,
-      i_store_data => s_EX_rs2_value,
+      i_store_data       => s_EX_rs2_value,
       i_immediate        => ID_EX_Immediate,
       i_pc_plus4         => ID_EX_PCPlus4,
       i_pc_plus_imm      => ID_EX_PCPlusImm,

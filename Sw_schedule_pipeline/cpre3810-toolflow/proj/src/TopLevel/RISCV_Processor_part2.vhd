@@ -280,9 +280,6 @@ architecture structureTopLevel of RISCV_Processor is
   -- WB-stage write enable
   signal WB_RegWriteEnable : std_logic;
 
-  -- Tariq: Flush wrong-path instruction when ID redirects fetch
-  signal s_PC_Redirect : std_logic;
-
   -- PC-related pipeline datapath registers
   signal ID_EX_PCPlus4     : std_logic_vector(31 downto 0);
   signal ID_EX_PCPlusImm   : std_logic_vector(31 downto 0);
@@ -366,7 +363,7 @@ begin
     elsif rising_edge(iCLK) then
 
       -- IF -> ID datapath
-      if iInstLd = '0' and s_PC_Redirect = '0' then
+      if iInstLd = '0' then
         IF_ID_Instruction <= s_Inst;
         IF_ID_PC          <= s_PC;
         IF_ID_PCPlus4     <= PCPlusFour;
@@ -484,7 +481,7 @@ begin
       o_pc             => s_PC,
       o_pc_plus4       => PCPlusFour,
       o_pc_plus_imm    => s_PCPlusImm,
-      o_redirect       => s_PC_Redirect
+      o_redirect       => open
     );
 
   -- Register addresses

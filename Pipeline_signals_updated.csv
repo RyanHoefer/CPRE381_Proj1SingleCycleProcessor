@@ -1,0 +1,22 @@
+﻿Control Signals,,,,,,,Datapath Values,,,,,
+Signal,Width (bits),Generated,Used,Purpose,Pipeline Path,,Signal,Width (bits),Generated,Used,Purpose,Pipeline Path
+ImmType,3,ID,ID,Immediate format selection,Not pipelined,,Instruction,32,IF,ID,Instruction decoding,IF/ID
+ALUSrc,1,ID,EX,Register or immediate operand selection,ID/EX,,PC,32,IF,ID,Current instruction address,IF/ID
+ALUControl,1,ID,EX,Addition or subtraction,ID/EX,,PCPlus4,32,IF,WB,Return address for JAL and JALR,IF/ID ? ID/EX ? EX/MEM ? MEM/WB
+s_selectAluOut,3,ID,EX,ALU operation selection,ID/EX,,ReadData1,32,ID,"ID, EX",First register operand,ID/EX
+s_sign,1,ID,"EX, MEM",Signed comparison and load extension,ID/EX ? EX/MEM,,ReadData2,32,ID,"ID, EX, MEM",Second register operand and store data,ID/EX ? EX/MEM
+s_dir,1,ID,EX,Shift direction,ID/EX,,Immediate,32,ID,"ID, EX, WB","Immediate operand, target calculation, and LUI",ID/EX ? EX/MEM ? MEM/WB
+s_arith,1,ID,EX,Arithmetic shift selection,ID/EX,,rd,5,ID,"EX, MEM, WB",Destination register address,ID/EX ? EX/MEM ? MEM/WB
+s_DMemWr,1,ID,MEM,Data memory write enable,ID/EX ? EX/MEM,,PCPlusImm,32,ID,WB,AUIPC result,ID/EX ? EX/MEM ? MEM/WB
+s_selectDataSize,2,ID,MEM,"Byte, halfword, or word selection",ID/EX ? EX/MEM,,ALUResult,32,EX,"MEM, WB",ALU result or memory address,EX/MEM ? MEM/WB
+ID_RegWrite,1,ID,"EX, MEM, WB",Register file write enable,ID/EX ? EX/MEM ? MEM/WB,,StoreData,32,EX,MEM,Value to be stored in memory,EX/MEM
+ResultSrc,3,ID,"EX, MEM, WB",Writeback source selection,ID/EX ? EX/MEM ? MEM/WB,,LoadData,32,MEM,WB,Value loaded from memory,MEM/WB
+HaltFlag,1,ID,WB,Stops execution when WFI reaches WB,ID/EX ? EX/MEM ? MEM/WB,,WriteData,32,WB,WB,Final value written to register file,Not pipelined
+PC_Redirect,1,ID,IF,Redirects PC for taken branches and jumps,Not pipelined,,s_rs1,5,ID,"ID, EX",First source register number for hazard detection and forwarding,ID/EX as ID_EX_rs1
+s_ID_UsesRS1,1,ID,"ID, EX",Indicates that the instruction reads rs1,ID/EX as ID_EX_usesRS1,,s_rs2,5,ID,"ID, EX",Second source register number for hazard detection and forwarding,ID/EX as ID_EX_rs2
+s_ID_UsesRS2,1,ID,"ID, EX",Indicates that the instruction reads rs2,ID/EX as ID_EX_usesRS2,,,,,,,
+s_ID_NeedsOperandsInID,1,ID,ID,Flags branches and JALR that use operands in Decode,Not pipelined,,,,,,,
+s_Stall_ID,1,ID,"IF, IF/ID, ID/EX",Holds the PC and IF/ID and inserts a bubble into ID/EX,Direct control connection,,,,,,,
+s_IF_ID_Flush,1,ID,IF/ID,Flushes IF/ID on a redirect or during instruction loading,Direct control connection,,,,,,,
+s_ForwardA,2,EX,EX,Selects the saved rs1 value or the MEM or WB result,Not pipelined,,,,,,,
+s_ForwardB,2,EX,EX,Selects the saved rs2 value or the MEM or WB result for the ALU or a store,Not pipelined,,,,,,,
